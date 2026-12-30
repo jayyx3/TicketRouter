@@ -1,0 +1,51 @@
+name: AI evaluation
+
+# Started by hand from the Actions tab, because each run uses the Gemini quota.
+# Needs the repository secret GOOGLE_API_KEY.
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  evaluation:
+    name: Run the evaluation cases
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
+      GEMINI_LLM_MODEL: gemini-3.5-flash-lite
+      GEMINI_EMBEDDING_MODEL: gemini-embedding-001
+      TRIAGE_BASE_URL: http://127.0.0.1:8000
+      TRIAGE_ENDPOINT: /triage
+      TRIAGE_TIMEOUT_SECONDS: "180"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v6
+      - name: Check that the API key is set
+        run: |
+          if [ -z "$GOOGLE_API_KEY" ]; then
+            echo "::error::Add the repository secret GOOGLE_API_KEY first."
+            exit 1
+          fi
+      - run: uv sync --frozen
+      - name: Start the triage API
+        run: |
+          nohup uv run --frozen python -m uvicorn triage_agent.backend.api:app --port 8000 > triage_api.log 2>&1 &
+          for attempt in $(seq 1 60); do
+            curl -sf http://127.0.0.1:8000/health | grep '"agent_loaded":true' && exit 0
+            sleep 2
+          done
+          cat triage_api.log
+          exit 1
+      - run: uv run --frozen python -m evaluation.run_evals
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: evaluation-report
+          path: |
+            reports/eval_report.json
+            reports/eval_report.md
+            triage_api.log
+          if-no-files-found: warn
