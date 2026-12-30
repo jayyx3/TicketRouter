@@ -1,0 +1,217 @@
+[
+  {
+    "subject": "SalesLens dashboards take over a minute to open",
+    "body": "Since Monday every dashboard loads for more than a minute and some stop with LEN-504. All 40 store managers use them to plan their day, and right now they have no figures. Is there a known problem?",
+    "product": "SalesLens",
+    "plan_tier": null,
+    "ai": {
+      "product_area": "Dashboards",
+      "category": "Performance",
+      "urgency": "P3",
+      "reasoning": "Dashboards are taking over a minute to load and throwing LEN-504 errors, impacting store managers' daily planning. While multiple users are affected, a known KB troubleshooting step applies for slow-loading dashboards.",
+      "known_issue": true,
+      "knowledge_base_match": {
+        "source": "saleslens.md",
+        "section": "Dashboards are slow or time out",
+        "category": "products",
+        "product": null,
+        "relevance_score": 0.6465407933572939,
+        "excerpt": "## Dashboards are slow or time out\n\nA dashboard that covers more than 24 months or more than 50 shops can take over 30 seconds. Shorten the period, or turn on Daily summaries for long periods. Error LEN-504 means a query ran for longer than 60 seconds. If every dashboard is slow, including small ones, check the status page and report the time it began."
+      },
+      "similar_tickets": [
+        {
+          "ticket_id": "TKT-30244",
+          "similarity_score": 0.8572249369543107,
+          "product": "SalesLens",
+          "product_area": "Dashboards",
+          "category": "Performance",
+          "urgency": "P3",
+          "status": "Resolved"
+        },
+        {
+          "ticket_id": "TKT-30010",
+          "similarity_score": 0.8567527000942537,
+          "product": "SalesLens",
+          "product_area": "Dashboards",
+          "category": "Performance",
+          "urgency": "P3",
+          "status": "Closed"
+        },
+        {
+          "ticket_id": "TKT-30170",
+          "similarity_score": 0.8558293054028163,
+          "product": "SalesLens",
+          "product_area": "Dashboards",
+          "category": "Performance",
+          "urgency": "P3",
+          "status": "Closed"
+        },
+        {
+          "ticket_id": "TKT-30107",
+          "similarity_score": 0.836800953745842,
+          "product": "SalesLens",
+          "product_area": "Dashboards",
+          "category": "Performance",
+          "urgency": "P2",
+          "status": "Closed"
+        },
+        {
+          "ticket_id": "TKT-30153",
+          "similarity_score": 0.8012106103427482,
+          "product": "SalesLens",
+          "product_area": "Dashboards",
+          "category": "Data Loss",
+          "urgency": "P2",
+          "status": "Closed"
+        }
+      ],
+      "recommended_team": "SalesLens Support",
+      "draft_response": "Hello, thank you for contacting support. We understand that your SalesLens dashboards are currently taking over a minute to load and failing with error LEN-504, leaving your store managers without figures. Error LEN-504 indicates that a query ran for longer than 60 seconds. If short periods or smaller dashboards are also running slowly, please check our status page and let us know the exact time the issue began so we can investigate further."
+    },
+    "flags": []
+  },
+  {
+    "subject": "Counts gone after we finished the stocktake",
+    "body": "We counted the whole warehouse last night with six scanners. This morning about 4,000 items show as not counted. The auditors come on Thursday and we can't repeat the count before then. Can you bring the numbers back?",
+    "product": "Stockroom",
+    "plan_tier": null,
+    "ai": {
+      "product_area": "Stocktakes",
+      "category": "Data Loss",
+      "urgency": "P2",
+      "reasoning": "The customer experienced missing inventory count data following a completed warehouse stocktake affecting 4,000 items with an impending auditor deadline, matching historical data loss incidents.",
+      "known_issue": true,
+      "knowledge_base_match": {
+        "source": "stockroom.md",
+        "section": "Stocktakes and missing counts",
+        "category": "products",
+        "product": null,
+        "relevance_score": 0.4768614070337327,
+        "excerpt": "## Stocktakes and missing counts\n\nDuring a stocktake, counts are saved on the scanner and uploaded every 30 seconds. If a scanner loses its connection, counts stay on the device until it reconnects. Do not sign out or reinstall the app before the upload finishes, because that clears unsent counts. If counts are missing after a stocktake was completed, do not start a new one. Support can restore a completed stocktake from the last 30 days."
+      },
+      "similar_tickets": [
+        {
+          "ticket_id": "TKT-30128",
+          "similarity_score": 0.7672192383782109,
+          "product": "Stockroom",
+          "product_area": "Stocktakes",
+          "category": "Data Loss",
+          "urgency": "P2",
+          "status": "Resolved"
+        },
+        {
+          "ticket_id": "TKT-30319",
+          "similarity_score": 0.7385964544395617,
+          "product": "Stockroom",
+          "product_area": "Stocktakes",
+          "category": "Data Loss",
+          "urgency": "P2",
+          "status": "In Progress"
+        },
+        {
+          "ticket_id": "TKT-30074",
+          "similarity_score": 0.7183806502242243,
+          "product": "Stockroom",
+          "product_area": "Stocktakes",
+          "category": "Data Loss",
+          "urgency": "P3",
+          "status": "Closed"
+        },
+        {
+          "ticket_id": "TKT-30089",
+          "similarity_score": 0.675965537501104,
+          "product": "Stockroom",
+          "product_area": "Stocktakes",
+          "category": "Performance",
+          "urgency": "P2",
+          "status": "Resolved"
+        },
+        {
+          "ticket_id": "TKT-30017",
+          "similarity_score": 0.6569019085168839,
+          "product": "Stockroom",
+          "product_area": "Stocktakes",
+          "category": "Data Loss",
+          "urgency": "P3",
+          "status": "Closed"
+        }
+      ],
+      "recommended_team": "Stockroom Support",
+      "draft_response": "Hello, thank you for reaching out to Stockroom Support. We understand how critical this missing inventory count is with the upcoming auditor visit on Thursday. Please do not start a new stocktake session. Our team is investigating the missing data from your scan batch and will look into restoring your completed stocktake as soon as possible."
+    },
+    "flags": []
+  },
+  {
+    "subject": "New staff can't sign in with single sign-on",
+    "body": "People who joined this week are sent back to the sign-in page without an error. Everyone else is fine. We added 12 new starters and none of them can get in.",
+    "product": "ShopPages",
+    "plan_tier": null,
+    "ai": {
+      "product_area": "Sign-in",
+      "category": "Bug",
+      "urgency": "P3",
+      "reasoning": "New staff members are unable to sign in via single sign-on and are redirected back to the login page without an error, affecting a subset of users while existing users remain unaffected.",
+      "known_issue": true,
+      "knowledge_base_match": {
+        "source": "sign-in-and-access.md",
+        "section": "Single sign-on problems",
+        "category": "troubleshooting",
+        "product": null,
+        "relevance_score": 0.7600887315195115,
+        "excerpt": "## Single sign-on problems\n\nSingle sign-on supports SAML 2.0 and OpenID Connect. A loop back to the sign-in page usually means the email sent by the identity provider does not match the email on the Team page. Error SSO-401 means the certificate has expired: download a new one from the identity provider and upload it under Security. Keep one admin with a password, so someone can still sign in if single sign-on stops working."
+      },
+      "similar_tickets": [
+        {
+          "ticket_id": "TKT-30204",
+          "similarity_score": 0.8005799143130963,
+          "product": "SalesLens",
+          "product_area": "Sign-in",
+          "category": "Bug",
+          "urgency": "P2",
+          "status": "Closed"
+        },
+        {
+          "ticket_id": "TKT-30241",
+          "similarity_score": 0.7935773741691488,
+          "product": "SalesLens",
+          "product_area": "Sign-in",
+          "category": "Bug",
+          "urgency": "P2",
+          "status": "Closed"
+        },
+        {
+          "ticket_id": "TKT-30048",
+          "similarity_score": 0.7934725095609835,
+          "product": "SalesLens",
+          "product_area": "Sign-in",
+          "category": "Bug",
+          "urgency": "P3",
+          "status": "Closed"
+        },
+        {
+          "ticket_id": "TKT-30127",
+          "similarity_score": 0.7835823986309061,
+          "product": "SalesLens",
+          "product_area": "Sign-in",
+          "category": "Bug",
+          "urgency": "P2",
+          "status": "Closed"
+        },
+        {
+          "ticket_id": "TKT-30326",
+          "similarity_score": 0.7793692310432604,
+          "product": "SalesLens",
+          "product_area": "Sign-in",
+          "category": "Bug",
+          "urgency": "P3",
+          "status": "In Progress"
+        }
+      ],
+      "recommended_team": "Identity and Access",
+      "draft_response": "Hello, thank you for reaching out to support. We understand that your newly added team members are currently experiencing issues signing in via single sign-on and are being redirected to the sign-in page. This can sometimes occur if the email address sent by the identity provider does not match the email address listed on your Team page. Please verify that the email addresses for the new accounts match on both sides, and let us know if the issue persists so we can assist further."
+    },
+    "flags": [
+      "Little supporting evidence"
+    ]
+  }
+]
