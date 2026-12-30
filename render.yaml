@@ -10,6 +10,9 @@ services:
         value: gemini-3.5-flash-lite
       - key: GEMINI_EMBEDDING_MODEL
         value: gemini-embedding-001
+      # The reranker is too slow for the free plan's small processor.
+      - key: RERANK
+        value: "off"
       # "Try the demo" without an account: AI runs a day for all visitors together.
       - key: DEMO_RUNS_PER_DAY
         value: "40"

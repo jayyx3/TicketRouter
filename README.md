@@ -6,6 +6,8 @@ TicketRouter reads a customer support ticket, decides how urgent it is, picks th
 
 It combines a LangGraph agent, hybrid search and Google Gemini with a FastAPI server and a React interface.
 
+**[Try the live demo](https://ticketrouter-qn41.onrender.com)**. No account is needed. The free server sleeps when nobody uses it, so the first visit can take about a minute.
+
 ![The queue: a triaged ticket with its team, urgency, category and draft reply](images/queue.png)
 
 ## Features
@@ -54,7 +56,7 @@ flowchart LR
     A -. reused for the same issue .-> H
 ```
 
-**Search.** Vector search (ChromaDB) finds tickets with a similar meaning. Keyword search (BM25) finds exact terms such as error codes. FlashRank then sorts the combined results.
+**Search.** Vector search (ChromaDB) finds tickets with a similar meaning. Keyword search (BM25) finds exact terms such as error codes. FlashRank then sorts the combined results. The live demo skips FlashRank (`RERANK=off`), because its free server has too little processor power. The accuracy results above include it.
 
 **Structured output.** Gemini has to fill in a fixed Pydantic schema, so a ticket can never go to a team that doesn't exist.
 
