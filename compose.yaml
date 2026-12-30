@@ -1,0 +1,15 @@
+services:
+  ticketrouter:
+    build: .
+    env_file: .env
+    environment:
+      # Keep hand-made labels in the volume too.
+      TICKETROUTER_LABELS: /app/var/labels.json
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - saved-data:/app/var
+    restart: unless-stopped
+
+volumes:
+  saved-data:
