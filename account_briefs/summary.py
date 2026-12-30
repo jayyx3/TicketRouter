@@ -11,6 +11,7 @@ from langchain_core.prompts import ChatPromptTemplate
 from langchain_google_genai import ChatGoogleGenerativeAI
 
 from utils.get_data import get_account_context
+from utils.rate_limit import gemini_limiter
 
 from account_briefs.prompts.prompt_account_analysis_human import ACCOUNT_ANALYSIS_HUMAN_PROMPT
 from account_briefs.prompts.prompt_account_analysis_system import ACCOUNT_ANALYSIS_SYSTEM_PROMPT
@@ -126,6 +127,7 @@ class AccountHealthSummarizer:
             google_api_key=GOOGLE_API_KEY,
             model=self.model_name,
             temperature=self.temperature,
+            rate_limiter=gemini_limiter,
         )
 
         # ---------------------------------------------------------------------

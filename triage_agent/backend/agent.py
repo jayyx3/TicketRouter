@@ -9,6 +9,8 @@ from langchain_google_genai import ChatGoogleGenerativeAI
 from langgraph.graph import END, START, StateGraph
 from pydantic import BaseModel
 
+from utils.rate_limit import gemini_limiter
+
 from .prompts.prompt_final_triage import FINAL_TRIAGE_PROMPT
 from .prompts.prompt_retrieval_assessment import RETRIEVAL_ASSESSMENT_PROMPT
 from .ranking import ticket_to_query
@@ -38,6 +40,7 @@ llm = ChatGoogleGenerativeAI(
         "GEMINI_LLM_MODEL"
     ),
     temperature=0,
+    rate_limiter=gemini_limiter,
 )
 
 # ============================================================

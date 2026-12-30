@@ -68,6 +68,8 @@ export async function postStream(
 export function explainError(error: unknown): string {
   if (error instanceof ServerError) return error.message;
   const text = error instanceof Error ? error.message : String(error);
+  if (/PerDay|requests per day/i.test(text))
+    return "Today's free Gemini limit is used up. It resets at midnight Pacific time. You can still look around.";
   if (/RESOURCE_EXHAUSTED|\b429\b/.test(text))
     return "Gemini's request limit was reached. Wait a minute, then run it again.";
   if (/UNAVAILABLE|\b503\b/.test(text)) return "Gemini is busy right now. Run it again in a moment.";
