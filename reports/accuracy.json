@@ -1,0 +1,119 @@
+{
+  "tickets": 100,
+  "model": "gemini-3.5-flash-lite",
+  "scores": {
+    "Full agent": {
+      "category": {
+        "correct": 97,
+        "accuracy": 0.97,
+        "low": 0.915479219195973,
+        "high": 0.9897456617765852,
+        "macro_f1": 0.9788961038961039
+      },
+      "urgency": {
+        "correct": 96,
+        "accuracy": 0.96,
+        "low": 0.9016278276739262,
+        "high": 0.9843369494481519,
+        "macro_f1": 0.9645670995670996,
+        "within_one_level": 1.0
+      },
+      "team": {
+        "correct": 94,
+        "accuracy": 0.94,
+        "low": 0.8752303146877749,
+        "high": 0.9722142547333434,
+        "macro_f1": 0.9068561604793489
+      }
+    },
+    "Same model, no search": {
+      "category": {
+        "correct": 90,
+        "accuracy": 0.9,
+        "low": 0.8256326956323347,
+        "high": 0.9447714583868638,
+        "macro_f1": 0.8798506424249208
+      },
+      "urgency": {
+        "correct": 62,
+        "accuracy": 0.62,
+        "low": 0.5220957382071034,
+        "high": 0.7090255079986562,
+        "macro_f1": 0.5104301678544232,
+        "within_one_level": 0.99
+      },
+      "team": {
+        "correct": 96,
+        "accuracy": 0.96,
+        "low": 0.9016278276739262,
+        "high": 0.9843369494481519,
+        "macro_f1": 0.9284210153775371
+      }
+    },
+    "Always the most common answer": {
+      "category": {
+        "correct": 34,
+        "accuracy": 0.34,
+        "low": 0.25461379497543,
+        "high": 0.43722454341689065,
+        "macro_f1": 0.06343283582089553
+      },
+      "urgency": {
+        "correct": 49,
+        "accuracy": 0.49,
+        "low": 0.3942183009238615,
+        "high": 0.5865215952256585,
+        "macro_f1": 0.1644295302013423,
+        "within_one_level": 0.97
+      },
+      "team": {
+        "correct": 17,
+        "accuracy": 0.17,
+        "low": 0.10893476059773155,
+        "high": 0.25548181233642975,
+        "macro_f1": 0.032288698955365625
+      }
+    },
+    "The dataset's own labels": {
+      "category": {
+        "correct": 97,
+        "accuracy": 0.97,
+        "low": 0.915479219195973,
+        "high": 0.9897456617765852,
+        "macro_f1": 0.9788961038961039
+      },
+      "urgency": {
+        "correct": 100,
+        "accuracy": 1.0,
+        "low": 0.963005192523998,
+        "high": 0.9999999999999998,
+        "macro_f1": 1.0,
+        "within_one_level": 1.0
+      },
+      "team": {
+        "correct": 100,
+        "accuracy": 1.0,
+        "low": 0.963005192523998,
+        "high": 0.9999999999999998,
+        "macro_f1": 1.0
+      }
+    }
+  },
+  "search_effect": {
+    "category": {
+      "only_a_correct": 10,
+      "only_b_correct": 3,
+      "p_value": 0.09228515625
+    },
+    "urgency": {
+      "only_a_correct": 35,
+      "only_b_correct": 1,
+      "p_value": 1.076841726899147e-09
+    },
+    "team": {
+      "only_a_correct": 0,
+      "only_b_correct": 2,
+      "p_value": 0.5
+    }
+  }
+}

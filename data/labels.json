@@ -1,0 +1,602 @@
+{
+  "TKT-30011": {
+    "category": "Billing",
+    "labelled_by": "Claude (AI)",
+    "team": "Billing",
+    "urgency": "P4"
+  },
+  "TKT-30018": {
+    "category": "Bug",
+    "labelled_by": "Claude (AI)",
+    "team": "ShopPages Support",
+    "urgency": "P2"
+  },
+  "TKT-30020": {
+    "category": "Bug",
+    "labelled_by": "Claude (AI)",
+    "team": "TillPoint Support",
+    "urgency": "P3"
+  },
+  "TKT-30024": {
+    "category": "Bug",
+    "labelled_by": "Claude (AI)",
+    "team": "TillPoint Support",
+    "urgency": "P3"
+  },
+  "TKT-30025": {
+    "category": "How-To",
+    "labelled_by": "Claude (AI)",
+    "team": "ShopPages Support",
+    "urgency": "P4"
+  },
+  "TKT-30026": {
+    "category": "Feature Request",
+    "labelled_by": "Claude (AI)",
+    "team": "ShipDesk Support",
+    "urgency": "P4"
+  },
+  "TKT-30030": {
+    "category": "Bug",
+    "labelled_by": "Claude (AI)",
+    "team": "SalesLens Support",
+    "urgency": "P3"
+  },
+  "TKT-30031": {
+    "category": "Bug",
+    "labelled_by": "Claude (AI)",
+    "team": "ShopPages Support",
+    "urgency": "P1"
+  },
+  "TKT-30032": {
+    "category": "Feature Request",
+    "labelled_by": "Claude (AI)",
+    "team": "Stockroom Support",
+    "urgency": "P4"
+  },
+  "TKT-30033": {
+    "category": "Feature Request",
+    "labelled_by": "Claude (AI)",
+    "team": "TillPoint Support",
+    "urgency": "P4"
+  },
+  "TKT-30036": {
+    "category": "Bug",
+    "labelled_by": "Claude (AI)",
+    "team": "ShopPages Support",
+    "urgency": "P4"
+  },
+  "TKT-30038": {
+    "category": "Bug",
+    "labelled_by": "Claude (AI)",
+    "team": "Stockroom Support",
+    "urgency": "P3"
+  },
+  "TKT-30042": {
+    "category": "Data Loss",
+    "labelled_by": "Claude (AI)",
+    "team": "Stockroom Support",
+    "urgency": "P3"
+  },
+  "TKT-30045": {
+    "category": "Performance",
+    "labelled_by": "Claude (AI)",
+    "team": "TillPoint Support",
+    "urgency": "P3"
+  },
+  "TKT-30047": {
+    "category": "Bug",
+    "labelled_by": "Claude (AI)",
+    "team": "TillPoint Support",
+    "urgency": "P1"
+  },
+  "TKT-30049": {
+    "category": "Feature Request",
+    "labelled_by": "Claude (AI)",
+    "team": "ShopPages Support",
+    "urgency": "P4"
+  },
+  "TKT-30050": {
+    "category": "Billing",
+    "labelled_by": "Claude (AI)",
+    "team": "Billing",
+    "urgency": "P4"
+  },
+  "TKT-30053": {
+    "category": "How-To",
+    "labelled_by": "Claude (AI)",
+    "team": "Identity and Access",
+    "urgency": "P4"
+  },
+  "TKT-30061": {
+    "category": "How-To",
+    "labelled_by": "Claude (AI)",
+    "team": "TillPoint Support",
+    "urgency": "P4"
+  },
+  "TKT-30064": {
+    "category": "Bug",
+    "labelled_by": "Claude (AI)",
+    "team": "Stockroom Support",
+    "urgency": "P3"
+  },
+  "TKT-30069": {
+    "category": "How-To",
+    "labelled_by": "Claude (AI)",
+    "team": "ShipDesk Support",
+    "urgency": "P4"
+  },
+  "TKT-30070": {
+    "category": "Performance",
+    "labelled_by": "Claude (AI)",
+    "team": "ShopPages Support",
+    "urgency": "P2"
+  },
+  "TKT-30074": {
+    "category": "Data Loss",
+    "labelled_by": "Claude (AI)",
+    "team": "Stockroom Support",
+    "urgency": "P3"
+  },
+  "TKT-30078": {
+    "category": "Billing",
+    "labelled_by": "Claude (AI)",
+    "team": "Billing",
+    "urgency": "P3"
+  },
+  "TKT-30081": {
+    "category": "Feature Request",
+    "labelled_by": "Claude (AI)",
+    "team": "ShopPages Support",
+    "urgency": "P4"
+  },
+  "TKT-30085": {
+    "category": "How-To",
+    "labelled_by": "Claude (AI)",
+    "team": "Stockroom Support",
+    "urgency": "P4"
+  },
+  "TKT-30088": {
+    "category": "Bug",
+    "labelled_by": "Claude (AI)",
+    "team": "ShipDesk Support",
+    "urgency": "P3"
+  },
+  "TKT-30090": {
+    "category": "Bug",
+    "labelled_by": "Claude (AI)",
+    "team": "ShipDesk Support",
+    "urgency": "P3"
+  },
+  "TKT-30093": {
+    "category": "Data Loss",
+    "labelled_by": "Claude (AI)",
+    "team": "TillPoint Support",
+    "urgency": "P2"
+  },
+  "TKT-30097": {
+    "category": "Bug",
+    "labelled_by": "Claude (AI)",
+    "team": "ShopPages Support",
+    "urgency": "P3"
+  },
+  "TKT-30106": {
+    "category": "Billing",
+    "labelled_by": "Claude (AI)",
+    "team": "Billing",
+    "urgency": "P3"
+  },
+  "TKT-30108": {
+    "category": "Integration",
+    "labelled_by": "Claude (AI)",
+    "team": "Integrations",
+    "urgency": "P3"
+  },
+  "TKT-30110": {
+    "category": "Performance",
+    "labelled_by": "Claude (AI)",
+    "team": "Stockroom Support",
+    "urgency": "P3"
+  },
+  "TKT-30114": {
+    "category": "Feature Request",
+    "labelled_by": "Claude (AI)",
+    "team": "Stockroom Support",
+    "urgency": "P4"
+  },
+  "TKT-30115": {
+    "category": "Data Loss",
+    "labelled_by": "Claude (AI)",
+    "team": "Stockroom Support",
+    "urgency": "P1"
+  },
+  "TKT-30117": {
+    "category": "Bug",
+    "labelled_by": "Claude (AI)",
+    "team": "SalesLens Support",
+    "urgency": "P3"
+  },
+  "TKT-30122": {
+    "category": "Billing",
+    "labelled_by": "Claude (AI)",
+    "team": "Billing",
+    "urgency": "P3"
+  },
+  "TKT-30124": {
+    "category": "Feature Request",
+    "labelled_by": "Claude (AI)",
+    "team": "TillPoint Support",
+    "urgency": "P4"
+  },
+  "TKT-30125": {
+    "category": "Data Loss",
+    "labelled_by": "Claude (AI)",
+    "team": "Stockroom Support",
+    "urgency": "P2"
+  },
+  "TKT-30128": {
+    "category": "Data Loss",
+    "labelled_by": "Claude (AI)",
+    "team": "Stockroom Support",
+    "urgency": "P2"
+  },
+  "TKT-30143": {
+    "category": "How-To",
+    "labelled_by": "Claude (AI)",
+    "team": "TillPoint Support",
+    "urgency": "P4"
+  },
+  "TKT-30147": {
+    "category": "How-To",
+    "labelled_by": "Claude (AI)",
+    "team": "SalesLens Support",
+    "urgency": "P4"
+  },
+  "TKT-30148": {
+    "category": "Billing",
+    "labelled_by": "Claude (AI)",
+    "team": "Billing",
+    "urgency": "P4"
+  },
+  "TKT-30149": {
+    "category": "Feature Request",
+    "labelled_by": "Claude (AI)",
+    "team": "SalesLens Support",
+    "urgency": "P4"
+  },
+  "TKT-30153": {
+    "category": "Data Loss",
+    "labelled_by": "Claude (AI)",
+    "team": "SalesLens Support",
+    "urgency": "P2"
+  },
+  "TKT-30154": {
+    "category": "How-To",
+    "labelled_by": "Claude (AI)",
+    "team": "TillPoint Support",
+    "urgency": "P4"
+  },
+  "TKT-30158": {
+    "category": "Billing",
+    "labelled_by": "Claude (AI)",
+    "team": "Billing",
+    "urgency": "P3"
+  },
+  "TKT-30161": {
+    "category": "Bug",
+    "labelled_by": "Claude (AI)",
+    "team": "TillPoint Support",
+    "urgency": "P3"
+  },
+  "TKT-30166": {
+    "category": "How-To",
+    "labelled_by": "Claude (AI)",
+    "team": "SalesLens Support",
+    "urgency": "P4"
+  },
+  "TKT-30172": {
+    "category": "Performance",
+    "labelled_by": "Claude (AI)",
+    "team": "ShopPages Support",
+    "urgency": "P3"
+  },
+  "TKT-30176": {
+    "category": "Bug",
+    "labelled_by": "Claude (AI)",
+    "team": "ShopPages Support",
+    "urgency": "P3"
+  },
+  "TKT-30178": {
+    "category": "Integration",
+    "labelled_by": "Claude (AI)",
+    "team": "Integrations",
+    "urgency": "P3"
+  },
+  "TKT-30186": {
+    "category": "Bug",
+    "labelled_by": "Claude (AI)",
+    "team": "Stockroom Support",
+    "urgency": "P3"
+  },
+  "TKT-30188": {
+    "category": "Billing",
+    "labelled_by": "Claude (AI)",
+    "team": "Billing",
+    "urgency": "P3"
+  },
+  "TKT-30191": {
+    "category": "Bug",
+    "labelled_by": "Claude (AI)",
+    "team": "SalesLens Support",
+    "urgency": "P3"
+  },
+  "TKT-30196": {
+    "category": "Bug",
+    "labelled_by": "Claude (AI)",
+    "team": "ShipDesk Support",
+    "urgency": "P2"
+  },
+  "TKT-30203": {
+    "category": "Performance",
+    "labelled_by": "Claude (AI)",
+    "team": "TillPoint Support",
+    "urgency": "P3"
+  },
+  "TKT-30204": {
+    "category": "Bug",
+    "labelled_by": "Claude (AI)",
+    "team": "Identity and Access",
+    "urgency": "P2"
+  },
+  "TKT-30205": {
+    "category": "Bug",
+    "labelled_by": "Claude (AI)",
+    "team": "ShopPages Support",
+    "urgency": "P3"
+  },
+  "TKT-30210": {
+    "category": "Bug",
+    "labelled_by": "Claude (AI)",
+    "team": "ShipDesk Support",
+    "urgency": "P3"
+  },
+  "TKT-30215": {
+    "category": "Data Loss",
+    "labelled_by": "Claude (AI)",
+    "team": "TillPoint Support",
+    "urgency": "P3"
+  },
+  "TKT-30216": {
+    "category": "Bug",
+    "labelled_by": "Claude (AI)",
+    "team": "ShipDesk Support",
+    "urgency": "P3"
+  },
+  "TKT-30218": {
+    "category": "How-To",
+    "labelled_by": "Claude (AI)",
+    "team": "TillPoint Support",
+    "urgency": "P4"
+  },
+  "TKT-30219": {
+    "category": "Onboarding",
+    "labelled_by": "Claude (AI)",
+    "team": "Customer Onboarding",
+    "urgency": "P4"
+  },
+  "TKT-30223": {
+    "category": "Performance",
+    "labelled_by": "Claude (AI)",
+    "team": "TillPoint Support",
+    "urgency": "P2"
+  },
+  "TKT-30225": {
+    "category": "How-To",
+    "labelled_by": "Claude (AI)",
+    "team": "SalesLens Support",
+    "urgency": "P4"
+  },
+  "TKT-30230": {
+    "category": "Integration",
+    "labelled_by": "Claude (AI)",
+    "team": "Integrations",
+    "urgency": "P3"
+  },
+  "TKT-30233": {
+    "category": "Bug",
+    "labelled_by": "Claude (AI)",
+    "team": "SalesLens Support",
+    "urgency": "P3"
+  },
+  "TKT-30239": {
+    "category": "Onboarding",
+    "labelled_by": "Claude (AI)",
+    "team": "Customer Onboarding",
+    "urgency": "P3"
+  },
+  "TKT-30247": {
+    "category": "Bug",
+    "labelled_by": "Claude (AI)",
+    "team": "Identity and Access",
+    "urgency": "P2"
+  },
+  "TKT-30251": {
+    "category": "Integration",
+    "labelled_by": "Claude (AI)",
+    "team": "Integrations",
+    "urgency": "P2"
+  },
+  "TKT-30254": {
+    "category": "Bug",
+    "labelled_by": "Claude (AI)",
+    "team": "TillPoint Support",
+    "urgency": "P4"
+  },
+  "TKT-30255": {
+    "category": "How-To",
+    "labelled_by": "Claude (AI)",
+    "team": "ShopPages Support",
+    "urgency": "P4"
+  },
+  "TKT-30260": {
+    "category": "Integration",
+    "labelled_by": "Claude (AI)",
+    "team": "Integrations",
+    "urgency": "P3"
+  },
+  "TKT-30265": {
+    "category": "Onboarding",
+    "labelled_by": "Claude (AI)",
+    "team": "Customer Onboarding",
+    "urgency": "P3"
+  },
+  "TKT-30271": {
+    "category": "Bug",
+    "labelled_by": "Claude (AI)",
+    "team": "TillPoint Support",
+    "urgency": "P3"
+  },
+  "TKT-30272": {
+    "category": "Bug",
+    "labelled_by": "Claude (AI)",
+    "team": "ShopPages Support",
+    "urgency": "P4"
+  },
+  "TKT-30273": {
+    "category": "Billing",
+    "labelled_by": "Claude (AI)",
+    "team": "Billing",
+    "urgency": "P3"
+  },
+  "TKT-30275": {
+    "category": "Billing",
+    "labelled_by": "Claude (AI)",
+    "team": "Billing",
+    "urgency": "P4"
+  },
+  "TKT-30277": {
+    "category": "Bug",
+    "labelled_by": "Claude (AI)",
+    "team": "Stockroom Support",
+    "urgency": "P3"
+  },
+  "TKT-30281": {
+    "category": "Bug",
+    "labelled_by": "Claude (AI)",
+    "team": "Identity and Access",
+    "urgency": "P2"
+  },
+  "TKT-30283": {
+    "category": "Data Loss",
+    "labelled_by": "Claude (AI)",
+    "team": "SalesLens Support",
+    "urgency": "P3"
+  },
+  "TKT-30286": {
+    "category": "Integration",
+    "labelled_by": "Claude (AI)",
+    "team": "Integrations",
+    "urgency": "P3"
+  },
+  "TKT-30287": {
+    "category": "Performance",
+    "labelled_by": "Claude (AI)",
+    "team": "ShipDesk Support",
+    "urgency": "P3"
+  },
+  "TKT-30288": {
+    "category": "Onboarding",
+    "labelled_by": "Claude (AI)",
+    "team": "Customer Onboarding",
+    "urgency": "P3"
+  },
+  "TKT-30290": {
+    "category": "How-To",
+    "labelled_by": "Claude (AI)",
+    "team": "Stockroom Support",
+    "urgency": "P3"
+  },
+  "TKT-30291": {
+    "category": "Onboarding",
+    "labelled_by": "Claude (AI)",
+    "team": "Customer Onboarding",
+    "urgency": "P2"
+  },
+  "TKT-30294": {
+    "category": "Bug",
+    "labelled_by": "Claude (AI)",
+    "team": "SalesLens Support",
+    "urgency": "P4"
+  },
+  "TKT-30295": {
+    "category": "Feature Request",
+    "labelled_by": "Claude (AI)",
+    "team": "ShipDesk Support",
+    "urgency": "P4"
+  },
+  "TKT-30296": {
+    "category": "Billing",
+    "labelled_by": "Claude (AI)",
+    "team": "Billing",
+    "urgency": "P3"
+  },
+  "TKT-30298": {
+    "category": "Billing",
+    "labelled_by": "Claude (AI)",
+    "team": "Billing",
+    "urgency": "P3"
+  },
+  "TKT-30299": {
+    "category": "Feature Request",
+    "labelled_by": "Claude (AI)",
+    "team": "ShopPages Support",
+    "urgency": "P4"
+  },
+  "TKT-30300": {
+    "category": "How-To",
+    "labelled_by": "Claude (AI)",
+    "team": "Stockroom Support",
+    "urgency": "P4"
+  },
+  "TKT-30309": {
+    "category": "Bug",
+    "labelled_by": "Claude (AI)",
+    "team": "ShipDesk Support",
+    "urgency": "P3"
+  },
+  "TKT-30315": {
+    "category": "Integration",
+    "labelled_by": "Claude (AI)",
+    "team": "Integrations",
+    "urgency": "P3"
+  },
+  "TKT-30318": {
+    "category": "Bug",
+    "labelled_by": "Claude (AI)",
+    "team": "Identity and Access",
+    "urgency": "P3"
+  },
+  "TKT-30322": {
+    "category": "Bug",
+    "labelled_by": "Claude (AI)",
+    "team": "Stockroom Support",
+    "urgency": "P2"
+  },
+  "TKT-30326": {
+    "category": "Bug",
+    "labelled_by": "Claude (AI)",
+    "team": "Identity and Access",
+    "urgency": "P3"
+  },
+  "TKT-30328": {
+    "category": "How-To",
+    "labelled_by": "Claude (AI)",
+    "team": "Stockroom Support",
+    "urgency": "P4"
+  },
+  "TKT-30329": {
+    "category": "How-To",
+    "labelled_by": "Claude (AI)",
+    "team": "ShipDesk Support",
+    "urgency": "P4"
+  }
+}
