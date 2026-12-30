@@ -12,6 +12,26 @@ RETRIEVAL_K = 10
 
 RRF_K = 60
 
+# The score of a document that both searches put first.
+BEST_RRF_SCORE = 2 / (RRF_K + 1)
+
+
+def rank_by_fusion(candidates: list[dict], top_k: int) -> list[dict]:
+    """Keep the order of the two searches. Used when the reranker is turned off."""
+    ranked = sorted(candidates, key=lambda c: c["rrf_score"], reverse=True)
+    return [
+        {
+            "content": c["document"].page_content,
+            "metadata": c["document"].metadata or {},
+            "rrf_score": c["rrf_score"],
+            "rerank_score": 0.0,
+            "metadata_score": 0.0,
+            "relevance_score": min(c["rrf_score"] / BEST_RRF_SCORE, 1.0),
+        }
+        for c in ranked[:top_k]
+    ]
+
+
 # ============================================================
 # TEXT NORMALIZATION
 # ============================================================

@@ -11,11 +11,13 @@ from langchain_chroma import Chroma
 from langchain_community.retrievers import BM25Retriever
 from langchain_core.documents import Document
 from langchain_google_genai import GoogleGenerativeAIEmbeddings
+from onnxruntime import InferenceSession, SessionOptions
 
 from .ranking import (
     build_reranker_text,
     deduplicate_results,
     metadata_relevance,
+    rank_by_fusion,
     reciprocal_rank_fusion,
 )
 
@@ -84,9 +86,25 @@ embeddings = GoogleGenerativeAIEmbeddings(
 # RERANKER
 # ============================================================
 
-reranker = Ranker(
-    model_name="ms-marco-MiniLM-L-12-v2"
-)
+def load_reranker() -> Ranker:
+    """Load FlashRank with one thread.
+
+    By default the ONNX runtime starts a thread for each core of the machine.
+    On small servers those threads compete for a fraction of one core.
+    """
+    ranker = Ranker(model_name="ms-marco-MiniLM-L-12-v2")
+    options = SessionOptions()
+    options.intra_op_num_threads = 1
+    options.inter_op_num_threads = 1
+    model_file = next(ranker.model_dir.glob("*.onnx"))
+    ranker.session = InferenceSession(str(model_file), options, providers=["CPUExecutionProvider"])
+    return ranker
+
+
+# RERANK=off keeps the order of the two searches. The reranker needs seconds of
+# processor time for each ticket, which is too slow on very small servers.
+RERANK = (os.getenv("RERANK") or "on").lower() != "off"
+reranker = load_reranker() if RERANK else None
 
 
 # ============================================================
@@ -299,9 +317,10 @@ def rerank_documents(
 ) -> list[dict]:
 
     if not candidates:
-
         return []
 
+    if reranker is None:
+        return rank_by_fusion(candidates, RERANK_TOP_K)
 
     passages = []
 
@@ -535,6 +554,10 @@ def merge_results(
     previous: list[dict],
     current: list[dict],
 ) -> list[dict]:
+
+    # On the first hop there is nothing to merge, and the results are already ranked.
+    if not previous:
+        return current
 
     merged = (
         deduplicate_results(

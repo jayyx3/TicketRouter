@@ -4,6 +4,7 @@ from triage_agent.backend.ranking import (
     deduplicate_results,
     extract_error_signatures,
     metadata_relevance,
+    rank_by_fusion,
     reciprocal_rank_fusion,
 )
 
@@ -30,3 +31,10 @@ def test_error_codes_are_found():
 def test_matching_product_scores_higher():
     query = "Stockroom connection timeout"
     assert metadata_relevance(query, doc("A", product="Stockroom")) > metadata_relevance(query, doc("B", product="TillPoint"))
+
+
+def test_without_the_reranker_the_best_fused_results_are_kept():
+    candidates = [{"document": doc(f"T{i}"), "rrf_score": score} for i, score in enumerate([0.01, 2 / 61, 0.02])]
+    results = rank_by_fusion(candidates, top_k=2)
+    assert [r["metadata"]["ticket_id"] for r in results] == ["T1", "T2"]
+    assert results[0]["relevance_score"] == 1
