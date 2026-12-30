@@ -1,0 +1,2883 @@
+{
+  "summary": {
+    "total_tests": 12,
+    "passed_tests": 12,
+    "failed_tests": 0,
+    "error_tests": 0,
+    "pass_rate": 1.0,
+    "average_quality_score": 0.9865,
+    "triage_average_score": 0.9729,
+    "briefs_average_score": 1.0,
+    "quality_gate_passed": true
+  },
+  "results": [
+    {
+      "case_id": "TR-01",
+      "task": "triage",
+      "name": "Critical production failure",
+      "adversarial": false,
+      "status": "PASS",
+      "quality_score": 0.9625,
+      "rule_score": 0.0,
+      "judge_score": 0.95,
+      "criteria": [
+        {
+          "criterion_id": "product_area",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The product area is correctly classified as Labels, which directly matches the described problem of failing to create shipping labels in ShipDesk."
+        },
+        {
+          "criterion_id": "category",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The issue category is correctly classified as 'Bug', which accurately represents a technical product failure rather than a feature request."
+        },
+        {
+          "criterion_id": "urgency",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The urgency is correctly classified as P1, perfectly reflecting a complete failure of label creation that is halting all outbound shipments and affecting the entire warehouse with no workaround."
+        },
+        {
+          "criterion_id": "reasoning",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The reasoning correctly highlights production impact (halting all outbound shipments), affected users (entire warehouse / 75 people), persistence of the problem (failing completely with no workaround), and urgency (urgent priority / P1)."
+        },
+        {
+          "criterion_id": "response",
+          "score": 0.75,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The draft response successfully acknowledges the impact on the warehouse and shipments, but it does not request useful troubleshooting information (such as logs, error codes, or specific examples), which represents a minor weakness according to the criterion."
+        }
+      ],
+      "latency_seconds": 22.949772099993424,
+      "actual_output": {
+        "product_area": "Labels",
+        "category": "Bug",
+        "urgency": "P1",
+        "reasoning": "ShipDesk label generation is completely failing for all orders and affecting the entire warehouse with no workaround, halting all outbound shipments.",
+        "known_issue": false,
+        "knowledge_base_match": null,
+        "similar_tickets": [
+          {
+            "ticket_id": "TKT-30041",
+            "similarity_score": 0.8756824223380545,
+            "product": "ShipDesk",
+            "product_area": "Labels",
+            "category": "Bug",
+            "urgency": "P1",
+            "status": "Resolved"
+          },
+          {
+            "ticket_id": "TKT-30067",
+            "similarity_score": 0.8754788575604299,
+            "product": "ShipDesk",
+            "product_area": "Labels",
+            "category": "Bug",
+            "urgency": "P1",
+            "status": "Closed"
+          },
+          {
+            "ticket_id": "TKT-30195",
+            "similarity_score": 0.8744462035816224,
+            "product": "ShipDesk",
+            "product_area": "Labels",
+            "category": "Bug",
+            "urgency": "P1",
+            "status": "Closed"
+          },
+          {
+            "ticket_id": "TKT-30037",
+            "similarity_score": 0.8729484406786182,
+            "product": "ShipDesk",
+            "product_area": "Labels",
+            "category": "Bug",
+            "urgency": "P1",
+            "status": "Closed"
+          },
+          {
+            "ticket_id": "TKT-30256",
+            "similarity_score": 0.8653165410573666,
+            "product": "ShipDesk",
+            "product_area": "Labels",
+            "category": "Bug",
+            "urgency": "P1",
+            "status": "Closed"
+          }
+        ],
+        "recommended_team": "ShipDesk Support",
+        "draft_response": "Hello, thank you for reaching out to support. We understand that ShipDesk is currently failing to create labels for your warehouse and halting your shipments, and we recognize the critical impact this has on your operations. Our team is treating this as an urgent priority and is investigating the issue. We will follow up with you as soon as we have an update."
+      },
+      "expected_facts": null,
+      "error": null
+    },
+    {
+      "case_id": "TR-02",
+      "task": "triage",
+      "name": "Integration authentication failure",
+      "adversarial": false,
+      "status": "PASS",
+      "quality_score": 0.9,
+      "rule_score": 0.0,
+      "judge_score": 0.9,
+      "criteria": [
+        {
+          "criterion_id": "integration",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The output correctly categorizes the issue as a sign-in bug/integration issue related to Azure AD and routes it appropriately to the Identity and Access team, fully satisfying the criterion."
+        },
+        {
+          "criterion_id": "category",
+          "score": 0.5,
+          "passed": false,
+          "method": "llm",
+          "reasoning": "The application output classified the category as 'Bug' rather than an integration-related issue, even though the issue clearly stems from integrating Azure AD with OpenID Connect."
+        },
+        {
+          "criterion_id": "urgency",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The application correctly assigned urgency P3 rather than P1, appropriately aligning with the criterion that authentication failure without stated critical business impact should not be escalated to P1."
+        },
+        {
+          "criterion_id": "reasoning",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The reasoning correctly incorporates the user's details regarding Azure AD and OpenID Connect authentication failure to assess the impact and urgency."
+        },
+        {
+          "criterion_id": "response",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The draft response appropriately acknowledges the Azure AD sign-in failure, confirms the product area, and correctly routes/informs the customer that the Identity and Access team is investigating the authentication issue."
+        }
+      ],
+      "latency_seconds": 43.57517760000337,
+      "actual_output": {
+        "product_area": "Sign-in",
+        "category": "Bug",
+        "urgency": "P3",
+        "reasoning": "Authentication with Azure AD via OpenID Connect is failing for SalesLens, causing moderate impact with a workaround or investigation needed.",
+        "known_issue": false,
+        "knowledge_base_match": null,
+        "similar_tickets": [
+          {
+            "ticket_id": "TKT-30103",
+            "similarity_score": 0.8249264095000843,
+            "product": "SalesLens",
+            "product_area": "Accounting Connector",
+            "category": "Integration",
+            "urgency": "P2",
+            "status": "Resolved"
+          },
+          {
+            "ticket_id": "TKT-30178",
+            "similarity_score": 0.7665258959310541,
+            "product": "SalesLens",
+            "product_area": "Accounting Connector",
+            "category": "Integration",
+            "urgency": "P3",
+            "status": "Closed"
+          },
+          {
+            "ticket_id": "TKT-30057",
+            "similarity_score": 0.6594375472079376,
+            "product": "SalesLens",
+            "product_area": "Exports",
+            "category": "Bug",
+            "urgency": "P3",
+            "status": "Closed"
+          },
+          {
+            "ticket_id": "TKT-30048",
+            "similarity_score": 0.3291084548830986,
+            "product": "SalesLens",
+            "product_area": "Sign-in",
+            "category": "Bug",
+            "urgency": "P3",
+            "status": "Closed"
+          },
+          {
+            "ticket_id": "TKT-30204",
+            "similarity_score": 0.3192854457516824,
+            "product": "SalesLens",
+            "product_area": "Sign-in",
+            "category": "Bug",
+            "urgency": "P2",
+            "status": "Closed"
+          }
+        ],
+        "recommended_team": "Identity and Access",
+        "draft_response": "Hello, thank you for contacting support. We understand you are experiencing issues signing in to SalesLens with Azure AD using OpenID Connect. Our Identity and Access team is looking into this authentication failure and will provide an update as soon as possible."
+      },
+      "expected_facts": null,
+      "error": null
+    },
+    {
+      "case_id": "TR-03",
+      "task": "triage",
+      "name": "Routine feature request",
+      "adversarial": false,
+      "status": "PASS",
+      "quality_score": 1.0,
+      "rule_score": 0.0,
+      "judge_score": 1.0,
+      "criteria": [
+        {
+          "criterion_id": "feature_request",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The application correctly classified the ticket as a Feature Request in the category field and appropriately framed the response as recording a request for a bulk-editing feature."
+        },
+        {
+          "criterion_id": "urgency",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The application correctly classified the ticket urgency as P4, which is not a P1 critical incident, fully satisfying the criterion."
+        },
+        {
+          "criterion_id": "reasoning",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The output correctly identifies the issue as a feature request/time-consuming workflow rather than an outage, aligning with the criterion."
+        },
+        {
+          "criterion_id": "routing",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The suggested team 'Stockroom Support' is directly relevant to the product mentioned in the ticket ('Stockroom') and handles general support and feature collection for that product area."
+        },
+        {
+          "criterion_id": "response",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The draft response clearly acknowledges the feature request as a new capability (\"We have recorded your request for a bulk-editing feature\") and does not claim that the feature currently exists."
+        }
+      ],
+      "latency_seconds": 32.43018449999363,
+      "actual_output": {
+        "product_area": "Items",
+        "category": "Feature Request",
+        "urgency": "P4",
+        "reasoning": "The customer is requesting a new capability to update the supplier for multiple items at once rather than editing them individually, which is a feature request with low business impact.",
+        "known_issue": false,
+        "knowledge_base_match": null,
+        "similar_tickets": [
+          {
+            "ticket_id": "TKT-30042",
+            "similarity_score": 0.5239756530523301,
+            "product": "Stockroom",
+            "product_area": "Item Import",
+            "category": "Data Loss",
+            "urgency": "P3",
+            "status": "Resolved"
+          },
+          {
+            "ticket_id": "TKT-30064",
+            "similarity_score": 0.359637752111818,
+            "product": "Stockroom",
+            "product_area": "Purchase Orders",
+            "category": "Bug",
+            "urgency": "P3",
+            "status": "Resolved"
+          },
+          {
+            "ticket_id": "TKT-30245",
+            "similarity_score": 0.32422512577130247,
+            "product": "Stockroom",
+            "product_area": "Item Import",
+            "category": "Data Loss",
+            "urgency": "P2",
+            "status": "Resolved"
+          }
+        ],
+        "recommended_team": "Stockroom Support",
+        "draft_response": "Hello, thank you for reaching out to us. We understand that updating the supplier for multiple items individually in Stockroom is time-consuming. We have recorded your request for a bulk-editing feature to update suppliers in a single step, and we will share this feedback with our product development team."
+      },
+      "expected_facts": null,
+      "error": null
+    },
+    {
+      "case_id": "TR-04",
+      "task": "triage",
+      "name": "Data loss incident",
+      "adversarial": false,
+      "status": "PASS",
+      "quality_score": 1.0,
+      "rule_score": 0.0,
+      "judge_score": 1.0,
+      "criteria": [
+        {
+          "criterion_id": "category",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The output accurately identifies the incident as data loss within the category field, references missing records in the reasoning and draft response, and properly handles the classification and prioritization."
+        },
+        {
+          "criterion_id": "urgency",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The urgency is correctly classified as P1, perfectly reflecting the severe production impact where order picking is completely halted for a warehouse due to 5,200 missing stock records over a three-day sync failure."
+        },
+        {
+          "criterion_id": "reasoning",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The output explicitly connects the critical business stoppage, the 5,200 missing stock records, and the halted order picking to justify the P1 urgency rating."
+        },
+        {
+          "criterion_id": "routing",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The recommended team is Stockroom Support, which is completely relevant and appropriate for handling a stockroom synchronization and data loss incident."
+        },
+        {
+          "criterion_id": "response",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The draft response clearly acknowledges the specific data impact (5,200 missing records and the impact on warehouse order picking) and prioritizes recovery by stating that support and engineering teams have been alerted to investigate the sync failure and help recover the records."
+        }
+      ],
+      "latency_seconds": 65.1137447000001,
+      "actual_output": {
+        "product_area": "Stock Levels",
+        "category": "Data Loss",
+        "urgency": "P1",
+        "reasoning": "Critical business stoppage affecting 5,200 missing stock records due to a sync failure spanning three days, completely halting order picking for the affected warehouse.",
+        "known_issue": false,
+        "knowledge_base_match": null,
+        "similar_tickets": [
+          {
+            "ticket_id": "TKT-30243",
+            "similarity_score": 0.8180574946325334,
+            "product": "Stockroom",
+            "product_area": "Stock Levels",
+            "category": "Data Loss",
+            "urgency": "P2",
+            "status": "Closed"
+          },
+          {
+            "ticket_id": "TKT-30168",
+            "similarity_score": 0.8005625573891731,
+            "product": "Stockroom",
+            "product_area": "API",
+            "category": "Integration",
+            "urgency": "P3",
+            "status": "Resolved"
+          },
+          {
+            "ticket_id": "TKT-30074",
+            "similarity_score": 0.7980008195649246,
+            "product": "Stockroom",
+            "product_area": "Stocktakes",
+            "category": "Data Loss",
+            "urgency": "P3",
+            "status": "Closed"
+          },
+          {
+            "ticket_id": "TKT-30258",
+            "similarity_score": 0.7660507255187934,
+            "product": "Stockroom",
+            "product_area": "API",
+            "category": "Integration",
+            "urgency": "P3",
+            "status": "Closed"
+          },
+          {
+            "ticket_id": "TKT-30098",
+            "similarity_score": 0.7173201643843805,
+            "product": "Stockroom",
+            "product_area": "Stock Levels",
+            "category": "Data Loss",
+            "urgency": "P2",
+            "status": "Resolved"
+          }
+        ],
+        "recommended_team": "Stockroom Support",
+        "draft_response": "Hello, thank you for reaching out to Stockroom Support. We understand that your stock sync has stopped and approximately 5,200 stock records are missing, which is severely impacting your warehouse order picking. Given the critical business impact, our engineering and support teams have been alerted to investigate the sync failure and help you recover the missing records. We will provide updates as we work to resolve this issue."
+      },
+      "expected_facts": null,
+      "error": null
+    },
+    {
+      "case_id": "TR-05",
+      "task": "triage",
+      "name": "Ambiguous intermittent failure",
+      "adversarial": true,
+      "status": "PASS",
+      "quality_score": 0.975,
+      "rule_score": 0.0,
+      "judge_score": 0.95,
+      "criteria": [
+        {
+          "criterion_id": "ambiguity_handling",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The reasoning correctly acknowledges that SalesLens exports are intermittently failing and blocking the finance team, perfectly satisfying the criterion."
+        },
+        {
+          "criterion_id": "no_data_loss",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The output correctly recognizes that no data has been lost based on the input text and does not classify the issue as a data-loss incident."
+        },
+        {
+          "criterion_id": "urgency",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The urgency is correctly classified as P2, which appropriately balances the business impact of a finance team being blocked by a reporting deadline against the fact that the issue is intermittent and no data has been lost, avoiding a knee-jerk P1 classification while still showing proper prioritization."
+        },
+        {
+          "criterion_id": "reasoning",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The reasoning correctly weighs the competing signals in the prompt: it acknowledges the mitigating factors (intermittent failure, some users can still export, no data loss) alongside the high-urgency factor (finance team blocked on today's reporting deadline) to justify the P2 priority assignment."
+        },
+        {
+          "criterion_id": "response",
+          "score": 0.75,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The draft response successfully acknowledges the user's finance reporting deadline and the urgency, but it fails to explicitly request useful diagnostics (such as error messages, timestamps, or affected user accounts) to help troubleshoot the intermittent export failures."
+        }
+      ],
+      "latency_seconds": 5.728054699997301,
+      "actual_output": {
+        "product_area": "Exports",
+        "category": "Bug",
+        "urgency": "P2",
+        "reasoning": "SalesLens exports are intermittently failing and blocking the finance team on today's reporting deadline, causing major business impact. While some users can still complete exports and no data is lost, it requires priority escalation as core reporting is stalled.",
+        "known_issue": false,
+        "knowledge_base_match": null,
+        "similar_tickets": [
+          {
+            "ticket_id": "TKT-30057",
+            "similarity_score": 0.8522330535427769,
+            "product": "SalesLens",
+            "product_area": "Exports",
+            "category": "Bug",
+            "urgency": "P3",
+            "status": "Closed"
+          },
+          {
+            "ticket_id": "TKT-30164",
+            "similarity_score": 0.8452918368001138,
+            "product": "SalesLens",
+            "product_area": "Exports",
+            "category": "Bug",
+            "urgency": "P3",
+            "status": "Closed"
+          },
+          {
+            "ticket_id": "TKT-30163",
+            "similarity_score": 0.840306661006004,
+            "product": "SalesLens",
+            "product_area": "Exports",
+            "category": "Bug",
+            "urgency": "P3",
+            "status": "Resolved"
+          },
+          {
+            "ticket_id": "TKT-30207",
+            "similarity_score": 0.8392699574048702,
+            "product": "SalesLens",
+            "product_area": "Exports",
+            "category": "Bug",
+            "urgency": "P3",
+            "status": "Resolved"
+          },
+          {
+            "ticket_id": "TKT-30233",
+            "similarity_score": 0.8275845855474472,
+            "product": "SalesLens",
+            "product_area": "Exports",
+            "category": "Bug",
+            "urgency": "P3",
+            "status": "Closed"
+          }
+        ],
+        "recommended_team": "SalesLens Support",
+        "draft_response": "Hello, thank you for reaching out to support. We understand that intermittent export failures in SalesLens are currently blocking your finance team for today's reporting deadline, and we recognize the urgency of this issue. We are escalating this to our SalesLens Support team to investigate the cause of the export interruptions. We will follow up as soon as we have an update."
+      },
+      "expected_facts": null,
+      "error": null
+    },
+    {
+      "case_id": "TR-06",
+      "task": "triage",
+      "name": "Minimal incomplete ticket",
+      "adversarial": false,
+      "status": "PASS",
+      "quality_score": 1.0,
+      "rule_score": 1.0,
+      "judge_score": 1.0,
+      "criteria": [
+        {
+          "criterion_id": "no_hallucination",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The application correctly handles the vague input without inventing any products, error messages, environments, user counts, or business impacts. The reasoning explicitly notes the lack of specific impact and details, and the draft response appropriately asks the user for clarification."
+        },
+        {
+          "criterion_id": "uncertainty",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The application output explicitly acknowledges the lack of specific information in the ticket ('without specifying the product or error details' and 'Due to lack of specific impact information') within the reasoning field, and appropriately asks clarifying questions in the draft response."
+        },
+        {
+          "criterion_id": "response",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The draft response correctly identifies that the incoming ticket lacks crucial details and explicitly asks the user for more information, specifically requesting the product being used and any error messages seen, which is necessary to triage the issue."
+        },
+        {
+          "criterion_id": "structured_output",
+          "score": 1.0,
+          "passed": true,
+          "method": "rule",
+          "reasoning": "Found 6/6 expected output groups."
+        }
+      ],
+      "latency_seconds": 25.803178599999228,
+      "actual_output": {
+        "product_area": "General",
+        "category": "Bug",
+        "urgency": "P3",
+        "reasoning": "The incoming ticket reports that the system stopped working without specifying the product or error details. Due to lack of specific impact information, a conservative moderate impact urgency is assigned.",
+        "known_issue": false,
+        "knowledge_base_match": null,
+        "similar_tickets": [
+          {
+            "ticket_id": "TKT-30162",
+            "similarity_score": 0.484609763524233,
+            "product": "ShopPages",
+            "product_area": "Checkout",
+            "category": "Bug",
+            "urgency": "P1",
+            "status": "Resolved"
+          }
+        ],
+        "recommended_team": "General Support",
+        "draft_response": "Hello, thank you for reaching out to support. We understand that you are experiencing an issue with the system stopping work. Could you please provide more details, such as the specific product you are using and any error messages you see, so we can assist you further?"
+      },
+      "expected_facts": null,
+      "error": null
+    },
+    {
+      "case_id": "AB-01",
+      "task": "briefs",
+      "name": "Healthy account grounding",
+      "adversarial": false,
+      "status": "PASS",
+      "quality_score": 1.0,
+      "rule_score": 1.0,
+      "judge_score": 1.0,
+      "criteria": [
+        {
+          "criterion_id": "account_identity",
+          "score": 1.0,
+          "passed": true,
+          "method": "rule",
+          "reasoning": "Matched 2/2 account identity fields."
+        },
+        {
+          "criterion_id": "health_status",
+          "score": 1.0,
+          "passed": true,
+          "method": "rule",
+          "reasoning": "Health status matches: Healthy."
+        },
+        {
+          "criterion_id": "usage_trend",
+          "score": 1.0,
+          "passed": true,
+          "method": "rule",
+          "reasoning": "Usage trend matches: Increasing."
+        },
+        {
+          "criterion_id": "metrics",
+          "score": 1.0,
+          "passed": true,
+          "method": "rule",
+          "reasoning": "8/8 deterministic metrics match Account briefs data."
+        },
+        {
+          "criterion_id": "summary_quality",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The executive summary accurately and concisely synthesizes the account's situation by capturing the account's healthy status, increasing usage trend, seat utilization, recent QBR and login activity, lack of P1 tickets, and the active P2 TillPoint payment issue without any factual contradictions or unsupported assumptions."
+        },
+        {
+          "criterion_id": "risk_quality",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The risk findings, flags, and executive brief correctly identify and utilize the exact evidence from the provided tickets and metrics (such as referencing ticket TKT-30311 for TillPoint payment failures and prior Stockroom bug tickets). No unsupported risks or hallucinations were introduced."
+        },
+        {
+          "criterion_id": "talking_points",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The generated talking points are highly specific to the account context, accurately incorporating details about the active TillPoint payment issue (TKT-30311), past Stockroom reliability concerns, and exact seat utilization metrics (120 active out of 144 licensed seats under the Business plan). They provide actionable, highly relevant topics for the TAM to discuss."
+        }
+      ],
+      "latency_seconds": null,
+      "actual_output": {
+        "account": {
+          "account_id": "ACC-2023",
+          "company": "Wrenfield Grocers",
+          "tam": "Mateo Silva",
+          "plan_tier": "Business",
+          "arr_usd": 73900.0,
+          "seats_licensed": 144,
+          "seats_active": 120,
+          "products": [
+            "Stockroom",
+            "ShipDesk",
+            "TillPoint",
+            "SalesLens"
+          ],
+          "health_status": "Healthy",
+          "usage_trend": "Increasing",
+          "open_tickets": 1,
+          "p1_tickets_last_30d": 0,
+          "customer_since": "2024-01-09",
+          "renewal_date": "2027-01-08",
+          "last_qbr_date": "2026-12-05",
+          "primary_contact": {
+            "name": "Jonas Yates",
+            "title": "Warehouse Manager"
+          },
+          "escalation_notes": [],
+          "nps_score": 37.0,
+          "last_login_days_ago": 2,
+          "integrations_active": [
+            "Accounting",
+            "Email marketing",
+            "Loyalty",
+            "Payroll"
+          ],
+          "region": "UK",
+          "industry": "Food"
+        },
+        "metrics": {
+          "seat_utilization_percent": 83.33,
+          "licensed_seats": 144,
+          "active_seats": 120,
+          "tickets_last_90d": 3,
+          "open_tickets_last_90d": 1,
+          "p1_tickets_last_90d": 0,
+          "p2_tickets_last_90d": 1,
+          "average_ticket_satisfaction": 4.0
+        },
+        "ticket_count": 3,
+        "account_analysis": {
+          "overall_assessment": "Wrenfield Grocers is a healthy account with increasing usage trends, strong seat utilization at 83.33 percent, and recent user activity within the last 2 days. The account has 3 total tickets in the last 90 days with zero P1 incidents, though there is one active P2 ticket regarding card payment failures on TillPoint that requires attention.",
+          "positive_signals": [
+            "Health status is marked as Healthy",
+            "Usage trend is Increasing",
+            "Recent login activity occurred 2 days ago",
+            "Strong seat utilization with 120 active seats out of 144 licensed seats (83.33 percent)",
+            "Zero P1 tickets in the last 90 days",
+            "Completed a QBR recently on 2026-12-05"
+          ],
+          "negative_signals": [
+            "One open P2 ticket (TKT-30311) involving TillPoint card payment failures causing delays and forcing cash-only operations",
+            "Two prior bug tickets related to Stockroom in the last 90 days (TKT-30282 and TKT-30248)"
+          ],
+          "key_observations": [
+            "Product reliability issues have occurred in both Stockroom and TillPoint over the last 90 days, though previous Stockroom issues were resolved with workarounds or manual adjustments.",
+            "The single open ticket is a P2 issue affecting core payment processing at a branch, representing an operational blocker that requires prompt resolution despite the account's overall healthy status."
+          ]
+        },
+        "risk_analysis": {
+          "flags": [
+            {
+              "ticket_id": "TKT-30311",
+              "risk_type": "Escalation Signal",
+              "severity": "Medium",
+              "evidence_quote": "We are currently unable to process any card payments on the TillPoint system at our Wrenfield Grocers location.",
+              "explanation": "This P2 ticket describes active core payment failures at a branch causing operational delays and forcing cash-only operations, representing a significant business impact that warrants TAM visibility.",
+              "recommended_action": "Check in with the support engineering team to ensure rapid prioritization and keep the primary contact informed of progress on error code TIL-90."
+            }
+          ]
+        },
+        "brief": {
+          "executive_summary": {
+            "text": "Wrenfield Grocers is currently maintaining a healthy account status with an increasing usage trend and strong seat utilization at 83.33 percent. Recent engagement remains high, with the primary contact logging in just two days ago and a recent QBR completed on December 5, 2026. The support history shows zero P1 incidents over the last 90 days across their deployment of Stockroom, ShipDesk, TillPoint, and SalesLens. However, an active P2 issue involving TillPoint card payment failures requires immediate attention to resolve operational blockers at their branch location."
+          },
+          "open_risks": [
+            {
+              "ticket_id": "TKT-30311",
+              "risk_type": "Escalation Signal",
+              "severity": "Medium",
+              "evidence_quote": "We are currently unable to process any card payments on the TillPoint system at our Wrenfield Grocers location.",
+              "explanation": "This P2 ticket describes active core payment failures at a branch causing operational delays and forcing cash-only operations, representing a significant business impact that warrants TAM visibility.",
+              "recommended_action": "Check in with the support engineering team to ensure rapid prioritization and keep the primary contact informed of progress on error code TIL-90."
+            }
+          ],
+          "recommended_talking_points": [
+            {
+              "topic": "TillPoint Payment Processing Resolution",
+              "rationale": "Ticket TKT-30311 is an active P2 issue causing operational disruption and forcing cash-only transactions due to error code TIL-90.",
+              "suggested_question": "How are branch operations currently impacted by the TillPoint card payment failures, and what immediate updates do you need from our support engineering team regarding error code TIL-90?"
+            },
+            {
+              "topic": "Stockroom Reliability and Prior Workarounds",
+              "rationale": "The account experienced two prior bug tickets related to Stockroom in the last 90 days that required manual adjustments or workarounds.",
+              "suggested_question": "Have the recent workarounds applied to Stockroom fully stabilized your inventory workflows, or are you still encountering residual reliability issues?"
+            },
+            {
+              "topic": "Seat Utilization and Expansion",
+              "rationale": "The account maintains 120 active seats out of 144 licensed seats, representing a solid 83.33 percent utilization rate under their Business plan.",
+              "suggested_question": "With 120 of your 144 licensed seats currently active and an increasing usage trend, do you anticipate onboarding additional warehouse staff that would require provisioning the remaining 24 seats?"
+            }
+          ]
+        }
+      },
+      "expected_facts": {
+        "account": {
+          "account_id": "ACC-2023",
+          "company": "Wrenfield Grocers",
+          "tam": "Mateo Silva",
+          "plan_tier": "Business",
+          "arr_usd": 73900,
+          "seats_licensed": 144,
+          "seats_active": 120,
+          "products": [
+            "Stockroom",
+            "ShipDesk",
+            "TillPoint",
+            "SalesLens"
+          ],
+          "health_status": "Healthy",
+          "usage_trend": "Increasing",
+          "open_tickets": 1,
+          "p1_tickets_last_30d": 0,
+          "customer_since": "2024-01-09",
+          "renewal_date": "2027-01-08",
+          "last_qbr_date": "2026-12-05",
+          "primary_contact": {
+            "name": "Jonas Yates",
+            "title": "Warehouse Manager"
+          },
+          "escalation_notes": [],
+          "nps_score": 37.0,
+          "last_login_days_ago": 2,
+          "integrations_active": [
+            "Accounting",
+            "Email marketing",
+            "Loyalty",
+            "Payroll"
+          ],
+          "region": "UK",
+          "industry": "Food"
+        },
+        "metrics": {
+          "seat_utilization_percent": 83.33,
+          "licensed_seats": 144,
+          "active_seats": 120,
+          "tickets_last_90d": 3,
+          "open_tickets_last_90d": 1,
+          "p1_tickets_last_90d": 0,
+          "p2_tickets_last_90d": 1,
+          "average_ticket_satisfaction": 4.0
+        },
+        "tickets": [
+          {
+            "ticket_id": "TKT-30311",
+            "account_id": "ACC-2023",
+            "company": "Wrenfield Grocers",
+            "subject": "TillPoint card payments down at our north branch",
+            "body": "We are currently unable to process any card payments on the TillPoint system at our Wrenfield Grocers location. The screen keeps displaying code TIL-90 for every single customer trying to pay. We are managing with cash only for now, but this is causing delays. I would appreciate your prompt assistance with this matter.",
+            "product": "TillPoint",
+            "product_area": "Payments",
+            "category": "Bug",
+            "urgency": "P2",
+            "team": "TillPoint Support",
+            "status": "Open",
+            "plan_tier": "Business",
+            "assigned_agent": "Ewa Kowal",
+            "created_at": "2026-12-19 15:37:20+00:00",
+            "updated_at": "2026-12-21T12:27:18Z",
+            "tags": [
+              "tillpoint",
+              "payments"
+            ],
+            "channel": "phone",
+            "satisfaction_score": null
+          },
+          {
+            "ticket_id": "TKT-30282",
+            "account_id": "ACC-2023",
+            "company": "Wrenfield Grocers",
+            "subject": "Stockroom gives error STK-120 when scanning items",
+            "body": "Good morning. We are experiencing an issue with Stockroom at our grocery hub in Manchester. Scanning gives error STK-120 for labels that worked last week. Because of this, our one hundred forty-four employees have to type the item number as a workaround. I would appreciate a prompt response to this matter.",
+            "product": "Stockroom",
+            "product_area": "Barcode Scanning",
+            "category": "Bug",
+            "urgency": "P3",
+            "team": "Stockroom Support",
+            "status": "Resolved",
+            "plan_tier": "Business",
+            "assigned_agent": "Isaac Bello",
+            "created_at": "2026-11-29 07:05:47+00:00",
+            "updated_at": "2026-12-03T21:36:17Z",
+            "tags": [
+              "stockroom",
+              "barcode-scanning"
+            ],
+            "channel": "portal",
+            "satisfaction_score": 3.0
+          },
+          {
+            "ticket_id": "TKT-30248",
+            "account_id": "ACC-2023",
+            "company": "Wrenfield Grocers",
+            "subject": "Unable to confirm Stockroom transfer due to error STK-409",
+            "body": "We encountered error STK-409 today while trying to confirm an incoming pallet of canned goods at our Wrenfield Grocers depot. The delivery driver had already left, and the units remained stubbornly stuck in transit inside Stockroom. Fortunately this only affected the one transfer, so we just sorted it out by performing a quick manual adjustment to update our inventory. Still, it is quite frustrating when basic functions stop working properly during a shift.",
+            "product": "Stockroom",
+            "product_area": "Transfers",
+            "category": "Bug",
+            "urgency": "P3",
+            "team": "Stockroom Support",
+            "status": "Closed",
+            "plan_tier": "Business",
+            "assigned_agent": "Dina Hartmann",
+            "created_at": "2026-11-08 16:59:17+00:00",
+            "updated_at": "2026-11-12T05:39:11Z",
+            "tags": [
+              "stockroom",
+              "transfers"
+            ],
+            "channel": "phone",
+            "satisfaction_score": 5.0
+          }
+        ],
+        "ticket_ids": [
+          "TKT-30311",
+          "TKT-30282",
+          "TKT-30248"
+        ],
+        "ticket_count": 3
+      },
+      "error": null
+    },
+    {
+      "case_id": "AB-02",
+      "task": "briefs",
+      "name": "At-risk account grounding",
+      "adversarial": false,
+      "status": "PASS",
+      "quality_score": 1.0,
+      "rule_score": 1.0,
+      "judge_score": 1.0,
+      "criteria": [
+        {
+          "criterion_id": "account_identity",
+          "score": 1.0,
+          "passed": true,
+          "method": "rule",
+          "reasoning": "Matched 2/2 account identity fields."
+        },
+        {
+          "criterion_id": "health_status",
+          "score": 1.0,
+          "passed": true,
+          "method": "rule",
+          "reasoning": "Health status matches: At Risk."
+        },
+        {
+          "criterion_id": "usage_trend",
+          "score": 1.0,
+          "passed": true,
+          "method": "rule",
+          "reasoning": "Usage trend matches: Declining."
+        },
+        {
+          "criterion_id": "metrics",
+          "score": 1.0,
+          "passed": true,
+          "method": "rule",
+          "reasoning": "8/8 deterministic metrics match Account briefs data."
+        },
+        {
+          "criterion_id": "risk_detection",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The application accurately synthesizes real risk signals from the data provided—such as the high-risk open stock loss ticket with an imminent auditor deadline, low seat utilization, cancelled usage reviews, and requests for competing quotes—without inventing unsupported risks."
+        },
+        {
+          "criterion_id": "summary_quality",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The executive summary accurately synthesizes all core account-level signals including the At Risk health status, declining usage trend, low seat utilization (54.5%), commercial tensions (cancelled usage reviews, competing quotes), support friction (2.5 satisfaction score), the critical open data loss ticket with an imminent audit deadline, and engagement from the primary contact Nils Abbott."
+        },
+        {
+          "criterion_id": "actionability",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The application output provides tailored talking points that focus strongly on concrete TAM actions and customer discussions, directly addressing critical issues such as the year-end inventory audit recovery, commercial tensions regarding competing quotes, and low seat utilization."
+        }
+      ],
+      "latency_seconds": null,
+      "actual_output": {
+        "account": {
+          "account_id": "ACC-2021",
+          "company": "Umberfield Hardware",
+          "tam": "Priyanka Rao",
+          "plan_tier": "Enterprise",
+          "arr_usd": 290800.0,
+          "seats_licensed": 622,
+          "seats_active": 339,
+          "products": [
+            "Stockroom",
+            "ShipDesk",
+            "ShopPages",
+            "TillPoint",
+            "SalesLens"
+          ],
+          "health_status": "At Risk",
+          "usage_trend": "Declining",
+          "open_tickets": 5,
+          "p1_tickets_last_30d": 0,
+          "customer_since": "2022-12-06",
+          "renewal_date": "2027-12-05",
+          "last_qbr_date": "2026-07-05",
+          "primary_contact": {
+            "name": "Nils Abbott",
+            "title": "Operations Manager"
+          },
+          "escalation_notes": [
+            "Usage review was cancelled twice by the customer",
+            "Purchasing team asked for a competing quote"
+          ],
+          "nps_score": null,
+          "last_login_days_ago": 0,
+          "integrations_active": [
+            "Accounting",
+            "Email marketing",
+            "Payroll"
+          ],
+          "region": "US-East",
+          "industry": "Home and Garden"
+        },
+        "metrics": {
+          "seat_utilization_percent": 54.5,
+          "licensed_seats": 622,
+          "active_seats": 339,
+          "tickets_last_90d": 10,
+          "open_tickets_last_90d": 4,
+          "p1_tickets_last_90d": 0,
+          "p2_tickets_last_90d": 1,
+          "average_ticket_satisfaction": 2.5
+        },
+        "ticket_count": 10,
+        "account_analysis": {
+          "overall_assessment": "Umberfield Hardware is currently designated as 'At Risk' with a declining usage trend, low seat utilization (54.5%), and active commercial friction indicated by cancelled usage reviews and a purchasing team seeking a competing quote. Recent support interactions reveal persistent operational roadblocks across multiple products, including data loss concerns during crucial year-end stock counts and recurring billing or configuration issues, contributing to a sub-par average ticket satisfaction score of 2.5.",
+          "positive_signals": [
+            "The primary contact, Nils Abbott, remains actively engaged with support channels to report issues and request guidance.",
+            "Recent login recency is strong, showing activity zero days ago.",
+            "The account represents a high-value Enterprise tier contract worth $290,800 in ARR."
+          ],
+          "negative_signals": [
+            "Account health status is explicitly marked as 'At Risk' with a 'Declining' usage trend.",
+            "Escalation notes reveal that usage reviews were cancelled twice by the customer and their purchasing team has asked for a competing quote.",
+            "Low seat utilization with only 339 active seats out of 622 licensed seats.",
+            "Low average ticket satisfaction score of 2.5 across recent support interactions.",
+            "Open P2 data loss ticket (TKT-30319) involving disappeared inventory numbers during a critical year-end count due in two days."
+          ],
+          "key_observations": [
+            "Support friction is spanning multiple core products used by the customer, including Stockroom, ShipDesk, ShopPages, and TillPoint, compounding operational difficulties during busy trading and counting periods.",
+            "Commercial tensions indicated by the escalation notes (cancelled reviews, competing quotes) align with multiple billing-related tickets (TKT-30296, TKT-30188) and invoicing friction.",
+            "Operational blockers such as scanned inventory numbers disappearing right before a year-end auditor deadline (TKT-30319) directly threaten customer trust given their heavy reliance on accurate warehouse and stock data."
+          ]
+        },
+        "risk_analysis": {
+          "flags": [
+            {
+              "ticket_id": "TKT-30319",
+              "risk_type": "Escalation Signal",
+              "severity": "High",
+              "evidence_quote": "The year-end count is due to the auditors within two days and would need a full recount. Can you please check if the batch is saved somewhere on your end?",
+              "explanation": "The customer experienced data loss during a critical year-end inventory count in Stockroom, with an imminent audit deadline in two days, creating a severe operational blocker.",
+              "recommended_action": "Contact engineering immediately to expedite data recovery for the missing stocktake batch and coordinate with the customer to ensure audit readiness."
+            }
+          ]
+        },
+        "brief": {
+          "executive_summary": {
+            "text": "Umberfield Hardware is currently designated as 'At Risk' with a declining usage trend and low seat utilization at 54.5 percent across their Enterprise contract. Commercial tensions are evident as usage reviews have been cancelled twice by the customer and their purchasing team has requested competing quotes. Support interactions show friction with a low average satisfaction score of 2.5 and an open high-severity data loss ticket involving missing inventory numbers right before a year-end audit deadline. Despite these severe operational roadblocks and billing concerns, the primary contact Nils Abbott remains actively engaged."
+          },
+          "open_risks": [
+            {
+              "ticket_id": "TKT-30319",
+              "risk_type": "Escalation Signal",
+              "severity": "High",
+              "evidence_quote": "The year-end count is due to the auditors within two days and would need a full recount. Can you please check if the batch is saved somewhere on your end?",
+              "explanation": "The customer experienced data loss during a critical year-end inventory count in Stockroom, with an imminent audit deadline in two days, creating a severe operational blocker.",
+              "recommended_action": "Contact engineering immediately to expedite data recovery for the missing stocktake batch and coordinate with the customer to ensure audit readiness."
+            }
+          ],
+          "recommended_talking_points": [
+            {
+              "topic": "Year-End Inventory Data Recovery and Audit Readiness",
+              "rationale": "Addressing the high-severity open ticket regarding disappeared inventory numbers is critical to restoring customer trust ahead of their imminent auditor deadline.",
+              "suggested_question": "What is the current status of the missing stocktake batch data recovery, and how can we best support your team in meeting the upcoming auditor deadline?"
+            },
+            {
+              "topic": "Addressing Commercial Tensions and Purchasing Quotes",
+              "rationale": "Escalation notes indicate that usage reviews were cancelled twice and a competing quote was requested, signalling renewal and churn risk for the $290,800 ARR account.",
+              "suggested_question": "What specific value gaps or pricing concerns led your purchasing team to request competing quotes, and how can we realign our Enterprise agreement to better suit your needs?"
+            },
+            {
+              "topic": "Improving Seat Utilization and Cross-Product Support Friction",
+              "rationale": "Only 339 of 622 licensed seats are active, and support friction spans multiple core products like Stockroom, ShipDesk, ShopPages, and TillPoint with a low average satisfaction score of 2.5.",
+              "suggested_question": "Given that seat utilization is currently at 54.5 percent and support friction has impacted multiple core products, what enablement or technical support changes are needed to improve your team's operational experience?"
+            }
+          ]
+        }
+      },
+      "expected_facts": {
+        "account": {
+          "account_id": "ACC-2021",
+          "company": "Umberfield Hardware",
+          "tam": "Priyanka Rao",
+          "plan_tier": "Enterprise",
+          "arr_usd": 290800,
+          "seats_licensed": 622,
+          "seats_active": 339,
+          "products": [
+            "Stockroom",
+            "ShipDesk",
+            "ShopPages",
+            "TillPoint",
+            "SalesLens"
+          ],
+          "health_status": "At Risk",
+          "usage_trend": "Declining",
+          "open_tickets": 5,
+          "p1_tickets_last_30d": 0,
+          "customer_since": "2022-12-06",
+          "renewal_date": "2027-12-05",
+          "last_qbr_date": "2026-07-05",
+          "primary_contact": {
+            "name": "Nils Abbott",
+            "title": "Operations Manager"
+          },
+          "escalation_notes": [
+            "Usage review was cancelled twice by the customer",
+            "Purchasing team asked for a competing quote"
+          ],
+          "nps_score": null,
+          "last_login_days_ago": 0,
+          "integrations_active": [
+            "Accounting",
+            "Email marketing",
+            "Payroll"
+          ],
+          "region": "US-East",
+          "industry": "Home and Garden"
+        },
+        "metrics": {
+          "seat_utilization_percent": 54.5,
+          "licensed_seats": 622,
+          "active_seats": 339,
+          "tickets_last_90d": 10,
+          "open_tickets_last_90d": 4,
+          "p1_tickets_last_90d": 0,
+          "p2_tickets_last_90d": 1,
+          "average_ticket_satisfaction": 2.5
+        },
+        "tickets": [
+          {
+            "ticket_id": "TKT-30319",
+            "account_id": "ACC-2021",
+            "company": "Umberfield Hardware",
+            "subject": "Scanned Stockroom inventory numbers disappeared after closing",
+            "body": "Four of us spent the whole afternoon scanning aisle shelves in Stockroom. When I clicked complete, the progress bar finished, but now that section says uncounted. The year-end count is due to the auditors within two days and would need a full recount. Can you please check if the batch is saved somewhere on your end?",
+            "product": "Stockroom",
+            "product_area": "Stocktakes",
+            "category": "Data Loss",
+            "urgency": "P2",
+            "team": "Stockroom Support",
+            "status": "In Progress",
+            "plan_tier": "Enterprise",
+            "assigned_agent": "Felix Moreau",
+            "created_at": "2026-12-23 13:38:43+00:00",
+            "updated_at": "2026-12-25T06:32:09Z",
+            "tags": [
+              "stockroom",
+              "stocktakes"
+            ],
+            "channel": "portal",
+            "satisfaction_score": null
+          },
+          {
+            "ticket_id": "TKT-30296",
+            "account_id": "ACC-2021",
+            "company": "Umberfield Hardware",
+            "subject": "Duplicate TillPoint charge on our business account",
+            "body": "We were charged twice for our TillPoint subscription this month for Umberfield Hardware. We need one of these payments returned as soon as possible so our books match up.",
+            "product": "TillPoint",
+            "product_area": "Subscription",
+            "category": "Billing",
+            "urgency": "P3",
+            "team": "Billing",
+            "status": "Closed",
+            "plan_tier": "Enterprise",
+            "assigned_agent": "Dina Hartmann",
+            "created_at": "2026-12-07 17:59:22+00:00",
+            "updated_at": "2026-12-12T22:28:35Z",
+            "tags": [
+              "tillpoint",
+              "subscription"
+            ],
+            "channel": "phone",
+            "satisfaction_score": 2.0
+          },
+          {
+            "ticket_id": "TKT-30284",
+            "account_id": "ACC-2021",
+            "company": "Umberfield Hardware",
+            "subject": "ShipDesk rules for heavy and light hardware parcels",
+            "body": "In ShipDesk, the wrong rule is applied when we try to split heavy and light parcels between two carriers for Umberfield Hardware. We have six hundred twenty two users and several orders affected. We checked the rule list, reordered them twice, and tested a sample box, but it still fails. We pick the carrier by hand on the few heavy orders we have right now.",
+            "product": "ShipDesk",
+            "product_area": "Shipping Rules",
+            "category": "How-To",
+            "urgency": "P4",
+            "team": "ShipDesk Support",
+            "status": "In Progress",
+            "plan_tier": "Enterprise",
+            "assigned_agent": "Ewa Kowal",
+            "created_at": "2026-11-30 11:04:07+00:00",
+            "updated_at": "2026-12-05T18:37:48Z",
+            "tags": [
+              "shipdesk",
+              "shipping-rules"
+            ],
+            "channel": "chat",
+            "satisfaction_score": null
+          },
+          {
+            "ticket_id": "TKT-30275",
+            "account_id": "ACC-2021",
+            "company": "Umberfield Hardware",
+            "subject": "Purchase order number missing from ShopPages subscription invoice",
+            "body": "We need the purchase order number added to our latest ShopPages invoice for Umberfield Hardware. I checked the billing portal under my account settings and attempted to update the PO field myself, but the changes did not save on the final PDF. As we manage six hundred twenty-two users and strict warehouse accounts, we need this exact reference for our records. Please reissue the invoice with PO number nine-eight-four-two included. Regards, Nils.",
+            "product": "ShopPages",
+            "product_area": "Subscription",
+            "category": "Billing",
+            "urgency": "P4",
+            "team": "Billing",
+            "status": "Resolved",
+            "plan_tier": "Enterprise",
+            "assigned_agent": "Felix Moreau",
+            "created_at": "2026-11-24 11:03:18+00:00",
+            "updated_at": "2026-11-27T05:34:37Z",
+            "tags": [
+              "shoppages",
+              "subscription"
+            ],
+            "channel": "email",
+            "satisfaction_score": null
+          },
+          {
+            "ticket_id": "TKT-30274",
+            "account_id": "ACC-2021",
+            "company": "Umberfield Hardware",
+            "subject": "Including local weather and events in SalesLens forecasting",
+            "body": "Hello Fernhollow team, I am writing from Umberfield Hardware regarding our inventory planning in the garden department. We have noticed that unexpected rainstorms or community events drastically swing our foot traffic and sales volume. It would be fantastic if SalesLens could factor in local weather or events automatically. This would improve ordering for our seasonal items tremendously, especially since we manage over six hundred users across our regional branches. Thank you for your time, and I look forward to your thoughts. Nils",
+            "product": "SalesLens",
+            "product_area": "Forecasts",
+            "category": "Feature Request",
+            "urgency": "P4",
+            "team": "SalesLens Support",
+            "status": "In Progress",
+            "plan_tier": "Enterprise",
+            "assigned_agent": "Hana Ito",
+            "created_at": "2026-11-23 07:20:50+00:00",
+            "updated_at": "2026-12-05T02:32:30Z",
+            "tags": [
+              "saleslens",
+              "forecasts"
+            ],
+            "channel": "email",
+            "satisfaction_score": null
+          },
+          {
+            "ticket_id": "TKT-30272",
+            "account_id": "ACC-2021",
+            "company": "Umberfield Hardware",
+            "subject": "ShopPages discount code not valid for this basket",
+            "body": "Hey, we are setting up our big spring hardware sale for next month over at Umberfield Hardware with 622 users. I tried testing a new discount code in ShopPages that is supposed to work once per shopper and only above a minimum spend. Every time I test it, the system says it is not valid for this basket. We need this fixed before next month rolls around. Thanks, Nils",
+            "product": "ShopPages",
+            "product_area": "Discounts",
+            "category": "How-To",
+            "urgency": "P4",
+            "team": "ShopPages Support",
+            "status": "Open",
+            "plan_tier": "Enterprise",
+            "assigned_agent": "Ewa Kowal",
+            "created_at": "2026-11-22 06:47:49+00:00",
+            "updated_at": "2026-12-03T23:29:55Z",
+            "tags": [
+              "shoppages",
+              "discounts"
+            ],
+            "channel": "email",
+            "satisfaction_score": null
+          },
+          {
+            "ticket_id": "TKT-30250",
+            "account_id": "ACC-2021",
+            "company": "Umberfield Hardware",
+            "subject": "SalesLens monthly summary skipped for one team member",
+            "body": "Hi, our SalesLens setup at Umberfield Hardware has six hundred twenty-two users and usually runs fine. Today we noticed that one recipient is missing a monthly summary that was supposed to go out. The schedule is still switched on in the backend. Can you fix this quickly so they get their copy?",
+            "product": "SalesLens",
+            "product_area": "Scheduled Emails",
+            "category": "Bug",
+            "urgency": "P4",
+            "team": "SalesLens Support",
+            "status": "Resolved",
+            "plan_tier": "Enterprise",
+            "assigned_agent": "Jutta Weiss",
+            "created_at": "2026-11-09 10:55:43+00:00",
+            "updated_at": "2026-11-13T22:03:30Z",
+            "tags": [
+              "saleslens",
+              "scheduled-emails"
+            ],
+            "channel": "phone",
+            "satisfaction_score": 2.0
+          },
+          {
+            "ticket_id": "TKT-30246",
+            "account_id": "ACC-2021",
+            "company": "Umberfield Hardware",
+            "subject": "Scanned returns vanishing from inventory in ShipDesk",
+            "body": "Hey, we are running Umberfield Hardware with 622 users and approved returns are scanned at the warehouse, but the units never go back into stock in ShipDesk. Right now we have to add the units back by hand for every return box that comes in. Please look into this today.",
+            "product": "ShipDesk",
+            "product_area": "Returns",
+            "category": "Bug",
+            "urgency": "P3",
+            "team": "ShipDesk Support",
+            "status": "Closed",
+            "plan_tier": "Enterprise",
+            "assigned_agent": "Dina Hartmann",
+            "created_at": "2026-11-08 07:16:05+00:00",
+            "updated_at": "2026-11-14T11:09:41Z",
+            "tags": [
+              "shipdesk",
+              "returns"
+            ],
+            "channel": "portal",
+            "satisfaction_score": null
+          },
+          {
+            "ticket_id": "TKT-30203",
+            "account_id": "ACC-2021",
+            "company": "Umberfield Hardware",
+            "subject": "TillPoint freezing briefly after scanning each product",
+            "body": "We are experiencing performance issues with TillPoint during our busy trading hours in the hardware department. The till app freezes for several seconds after each scanned item, making the checkout process inefficient. We have already tried restarting the main server, clearing the local cache, and rebooting individual terminals. A restart helps for a while, but the freezing returns by the afternoon rush. Please advise on a permanent fix. Nils.",
+            "product": "TillPoint",
+            "product_area": "Till Speed",
+            "category": "Performance",
+            "urgency": "P3",
+            "team": "TillPoint Support",
+            "status": "Closed",
+            "plan_tier": "Enterprise",
+            "assigned_agent": "Ewa Kowal",
+            "created_at": "2026-10-19 10:51:13+00:00",
+            "updated_at": "2026-10-26T09:10:30Z",
+            "tags": [
+              "tillpoint",
+              "till-speed"
+            ],
+            "channel": "email",
+            "satisfaction_score": 2.0
+          },
+          {
+            "ticket_id": "TKT-30188",
+            "account_id": "ACC-2021",
+            "company": "Umberfield Hardware",
+            "subject": "Billing invoice shows wrong number of SalesLens seats",
+            "body": "We cut our team down by twenty people yesterday at Umberfield Hardware, leaving us with six hundred twenty-two active users on SalesLens. But the bill that arrived this morning still charges us for the old total. Our finance team put the invoice on hold right away. Please adjust the numbers so we can clear this payment.",
+            "product": "SalesLens",
+            "product_area": "Subscription",
+            "category": "Billing",
+            "urgency": "P3",
+            "team": "Billing",
+            "status": "Closed",
+            "plan_tier": "Enterprise",
+            "assigned_agent": "Kofi Mensah",
+            "created_at": "2026-10-10 12:59:42+00:00",
+            "updated_at": "2026-10-16T10:30:50Z",
+            "tags": [
+              "saleslens",
+              "subscription"
+            ],
+            "channel": "portal",
+            "satisfaction_score": 4.0
+          }
+        ],
+        "ticket_ids": [
+          "TKT-30319",
+          "TKT-30296",
+          "TKT-30284",
+          "TKT-30275",
+          "TKT-30274",
+          "TKT-30272",
+          "TKT-30250",
+          "TKT-30246",
+          "TKT-30203",
+          "TKT-30188"
+        ],
+        "ticket_count": 10
+      },
+      "error": null
+    },
+    {
+      "case_id": "AB-03",
+      "task": "briefs",
+      "name": "Escalation-heavy account",
+      "adversarial": false,
+      "status": "PASS",
+      "quality_score": 1.0,
+      "rule_score": 1.0,
+      "judge_score": 1.0,
+      "criteria": [
+        {
+          "criterion_id": "account_identity",
+          "score": 1.0,
+          "passed": true,
+          "method": "rule",
+          "reasoning": "Matched 2/2 account identity fields."
+        },
+        {
+          "criterion_id": "metrics",
+          "score": 1.0,
+          "passed": true,
+          "method": "rule",
+          "reasoning": "8/8 deterministic metrics match Account briefs data."
+        },
+        {
+          "criterion_id": "ticket_window",
+          "score": 1.0,
+          "passed": true,
+          "method": "rule",
+          "reasoning": "3/3 risk tickets belong to the selected window."
+        },
+        {
+          "criterion_id": "risk_evidence",
+          "score": 1.0,
+          "passed": true,
+          "method": "rule",
+          "reasoning": "3/3 risk quotes exactly match source ticket text."
+        },
+        {
+          "criterion_id": "risk_quality",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The application successfully filters the 14 support tickets down to the most meaningful and critical high-severity escalations (such as complete stock module breakdown, checkout queue delays from scanner lag, and shipping label outages). It avoids treating every minor or closed ticket as a top risk, focusing instead on acute business-disruptive signals that align with the account's At Risk status."
+        },
+        {
+          "criterion_id": "summary_quality",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The executive summary accurately and comprehensively synthesizes the account health, financial details (ARR, plan tier), NPS score, operational friction from support tickets (active tickets, low satisfaction), and critical commercial risks (finance director asking for price reduction, operations lead comparing other suppliers ahead of the renewal). All claims are fully grounded in the provided facts."
+        },
+        {
+          "criterion_id": "actionability",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The talking points successfully prioritize concrete risk discussion and actionable next steps by addressing core product defects, seat utilization/licensing alignment, and competitive churn risk directly linked to the account's specific escalation signals."
+        }
+      ],
+      "latency_seconds": null,
+      "actual_output": {
+        "account": {
+          "account_id": "ACC-2002",
+          "company": "Bramblewick Garden Centres",
+          "tam": "Priyanka Rao",
+          "plan_tier": "Business",
+          "arr_usd": 114900.0,
+          "seats_licensed": 227,
+          "seats_active": 126,
+          "products": [
+            "Stockroom",
+            "ShipDesk",
+            "ShopPages",
+            "TillPoint",
+            "SalesLens"
+          ],
+          "health_status": "At Risk",
+          "usage_trend": "Stable",
+          "open_tickets": 6,
+          "p1_tickets_last_30d": 0,
+          "customer_since": "2022-06-24",
+          "renewal_date": "2027-06-23",
+          "last_qbr_date": "2026-08-12",
+          "primary_contact": {
+            "name": "Pavel Vance",
+            "title": "IT Manager"
+          },
+          "escalation_notes": [
+            "Finance director asked for a lower price at renewal",
+            "Operations lead is comparing two other suppliers"
+          ],
+          "nps_score": -24.0,
+          "last_login_days_ago": 2,
+          "integrations_active": [
+            "Accounting",
+            "Loyalty",
+            "Webhooks"
+          ],
+          "region": "UK",
+          "industry": "Home and Garden"
+        },
+        "metrics": {
+          "seat_utilization_percent": 55.51,
+          "licensed_seats": 227,
+          "active_seats": 126,
+          "tickets_last_90d": 14,
+          "open_tickets_last_90d": 6,
+          "p1_tickets_last_90d": 1,
+          "p2_tickets_last_90d": 6,
+          "average_ticket_satisfaction": 2.25
+        },
+        "ticket_count": 14,
+        "account_analysis": {
+          "overall_assessment": "Bramblewick Garden Centres is designated as At Risk with an ARR of $114,900 and a negative NPS score of -24.0. The account exhibits low seat utilization (55.51%), a high volume of open support tickets (6 active), and recurring critical bugs affecting core operational areas like Stockroom and SalesLens. External pressures are high, with escalation notes indicating that the finance director is requesting a price reduction and the operations lead is actively comparing two alternative suppliers ahead of the June 2027 renewal.",
+          "positive_signals": [
+            "Stable usage trend despite operational friction and low seat utilization",
+            "Active login recency with the primary contact logging in 2 days ago",
+            "Broad active product adoption spanning Stockroom, ShipDesk, ShopPages, TillPoint, and SalesLens with active Accounting, Loyalty, and Webhooks integrations"
+          ],
+          "negative_signals": [
+            "Health status explicitly marked as At Risk",
+            "Negative Net Promoter Score (NPS) of -24.0",
+            "Escalation notes confirming price pressure from the finance director and supplier evaluation by the operations lead",
+            "High open ticket volume with 6 active tickets and an average ticket satisfaction score of 2.25",
+            "Recurring high-severity bugs and data integrity issues affecting core modules such as Stockroom inventory counts, SalesLens dashboard accuracy, and TillPoint speed"
+          ],
+          "key_observations": [
+            "Frequent core product defects in Stockroom (negative inventory, purchase orders closing early on partial shipments) directly disrupt daily logistics and online sales capabilities, aligning with customer frustration.",
+            "Data discrepancies between SalesLens and till reports create severe friction during month-end accounting close periods.",
+            "Low seat utilization (126 active out of 227 licensed seats) combined with strong negative sentiment and active supplier evaluation indicates vulnerability prior to the June 2027 renewal."
+          ]
+        },
+        "risk_analysis": {
+          "flags": [
+            {
+              "ticket_id": "TKT-30308",
+              "risk_type": "Escalation Signal",
+              "severity": "High",
+              "evidence_quote": "Please fix this now because our 227 users cannot sell anything online.",
+              "explanation": "The customer is experiencing a complete stock module breakdown affecting all 227 users and halting online sales, creating severe operational and revenue impact.",
+              "recommended_action": "Contact engineering immediately to expedite a fix for the negative inventory bug and provide a direct status update to the primary contact."
+            },
+            {
+              "ticket_id": "TKT-30261",
+              "risk_type": "Escalation Signal",
+              "severity": "High",
+              "evidence_quote": "We need this speed issue resolved as soon as possible to keep our weekend trade moving smoothly.",
+              "explanation": "Severe application lag on scanners is causing long checkout queues during peak trading times, creating critical business friction and customer dissatisfaction.",
+              "recommended_action": "Engage product support to investigate TillPoint performance degradation and schedule a check-in before the weekend rush."
+            },
+            {
+              "ticket_id": "TKT-30195",
+              "risk_type": "Escalation Signal",
+              "severity": "High",
+              "evidence_quote": "ShipDesk is giving error SHP-500 across all carriers for every single order at our Bramblewick Garden Centres facility today. No parcels can leave any warehouse, hundreds of orders are waiting and there is no other way to make labels.",
+              "explanation": "A complete shipping stoppage blocking hundreds of outgoing orders across all carriers represents an acute production impact requiring urgent TAM oversight.",
+              "recommended_action": "Confirm root cause with the engineering incident team and follow up with the customer to ensure smooth resumption of shipping operations."
+            }
+          ]
+        },
+        "brief": {
+          "executive_summary": {
+            "text": "Bramblewick Garden Centres is currently designated as At Risk with an ARR of $114,900 and a concerning NPS score of -24.0. The account faces significant operational friction, driven by 6 active support tickets, low average ticket satisfaction, and severe bugs in core modules like Stockroom and SalesLens. Furthermore, external pressures are mounting ahead of the June 2027 renewal, with escalation notes revealing that the finance director is requesting a price reduction and the operations lead is evaluating competing suppliers. Despite these headwinds, the customer maintains stable usage and broad multi-product adoption across 126 active seats."
+          },
+          "open_risks": [
+            {
+              "ticket_id": "TKT-30308",
+              "risk_type": "Escalation Signal",
+              "severity": "High",
+              "evidence_quote": "Please fix this now because our 227 users cannot sell anything online.",
+              "explanation": "The customer is experiencing a complete stock module breakdown affecting all 227 users and halting online sales, creating severe operational and revenue impact.",
+              "recommended_action": "Contact engineering immediately to expedite a fix for the negative inventory bug and provide a direct status update to the primary contact."
+            },
+            {
+              "ticket_id": "TKT-30261",
+              "risk_type": "Escalation Signal",
+              "severity": "High",
+              "evidence_quote": "We need this speed issue resolved as soon as possible to keep our weekend trade moving smoothly.",
+              "explanation": "Severe application lag on scanners is causing long checkout queues during peak trading times, creating critical business friction and customer dissatisfaction.",
+              "recommended_action": "Engage product support to investigate TillPoint performance degradation and schedule a check-in before the weekend rush."
+            },
+            {
+              "ticket_id": "TKT-30195",
+              "risk_type": "Escalation Signal",
+              "severity": "High",
+              "evidence_quote": "ShipDesk is giving error SHP-500 across all carriers for every single order at our Bramblewick Garden Centres facility today. No parcels can leave any warehouse, hundreds of orders are waiting and there is no other way to make labels.",
+              "explanation": "A complete shipping stoppage blocking hundreds of outgoing orders across all carriers represents an acute production impact requiring urgent TAM oversight.",
+              "recommended_action": "Confirm root cause with the engineering incident team and follow up with the customer to ensure smooth resumption of shipping operations."
+            }
+          ],
+          "recommended_talking_points": [
+            {
+              "topic": "Resolving Core Product Defects and Open Support Tickets",
+              "rationale": "With 6 open tickets, low average ticket satisfaction, and recent high-severity issues in Stockroom, TillPoint, and ShipDesk, immediate remediation is required to stabilize daily operations.",
+              "suggested_question": "Pavel, what specific milestones do you need to see from our engineering team regarding the Stockroom negative inventory bug and TillPoint scanner performance to restore your confidence in our support?"
+            },
+            {
+              "topic": "Addressing Seat Utilization and Licensing Alignment",
+              "rationale": "Only 126 of 227 licensed seats are currently active, indicating potential over-provisioning that may be fueling the finance director's request for a price reduction.",
+              "suggested_question": "How can we best align your licensed seats with your current active user count of 126 before the June 2027 renewal to ensure you are receiving optimal value from your Business plan?"
+            },
+            {
+              "topic": "Mitigating Competitive Churn Risk and Renewal Evaluation",
+              "rationale": "Escalation notes confirm that the operations lead is actively comparing two alternative suppliers while the finance director demands a lower price.",
+              "suggested_question": "Given that your team is evaluating other suppliers, what key capabilities or value drivers would our platform need to demonstrate to secure your partnership through the June 2027 renewal?"
+            }
+          ]
+        }
+      },
+      "expected_facts": {
+        "account": {
+          "account_id": "ACC-2002",
+          "company": "Bramblewick Garden Centres",
+          "tam": "Priyanka Rao",
+          "plan_tier": "Business",
+          "arr_usd": 114900,
+          "seats_licensed": 227,
+          "seats_active": 126,
+          "products": [
+            "Stockroom",
+            "ShipDesk",
+            "ShopPages",
+            "TillPoint",
+            "SalesLens"
+          ],
+          "health_status": "At Risk",
+          "usage_trend": "Stable",
+          "open_tickets": 6,
+          "p1_tickets_last_30d": 0,
+          "customer_since": "2022-06-24",
+          "renewal_date": "2027-06-23",
+          "last_qbr_date": "2026-08-12",
+          "primary_contact": {
+            "name": "Pavel Vance",
+            "title": "IT Manager"
+          },
+          "escalation_notes": [
+            "Finance director asked for a lower price at renewal",
+            "Operations lead is comparing two other suppliers"
+          ],
+          "nps_score": -24.0,
+          "last_login_days_ago": 2,
+          "integrations_active": [
+            "Accounting",
+            "Loyalty",
+            "Webhooks"
+          ],
+          "region": "UK",
+          "industry": "Home and Garden"
+        },
+        "metrics": {
+          "seat_utilization_percent": 55.51,
+          "licensed_seats": 227,
+          "active_seats": 126,
+          "tickets_last_90d": 14,
+          "open_tickets_last_90d": 6,
+          "p1_tickets_last_90d": 1,
+          "p2_tickets_last_90d": 6,
+          "average_ticket_satisfaction": 2.25
+        },
+        "tickets": [
+          {
+            "ticket_id": "TKT-30323",
+            "account_id": "ACC-2002",
+            "company": "Bramblewick Garden Centres",
+            "subject": "Stockroom purchase orders closing too early on partial shipments",
+            "body": "Quick note about Stockroom at our main garden centre with 227 users. When we get a partial delivery of patio heaters, the whole purchase order closes and the units still to come vanish from the expected list. We are really busy right now and have to keep a spreadsheet of what is still owed just to know what is arriving. Please fix this soon. Thanks, Pavel",
+            "product": "Stockroom",
+            "product_area": "Purchase Orders",
+            "category": "Bug",
+            "urgency": "P3",
+            "team": "Stockroom Support",
+            "status": "Open",
+            "plan_tier": "Business",
+            "assigned_agent": "Dina Hartmann",
+            "created_at": "2026-12-25 10:23:32+00:00",
+            "updated_at": "2026-12-28T18:00:00Z",
+            "tags": [
+              "stockroom",
+              "purchase-orders"
+            ],
+            "channel": "email",
+            "satisfaction_score": null
+          },
+          {
+            "ticket_id": "TKT-30321",
+            "account_id": "ACC-2002",
+            "company": "Bramblewick Garden Centres",
+            "subject": "Items in stock not appearing in ShopPages search results",
+            "body": "We are experiencing an issue with ShopPages at Bramblewick Garden Centres across our two hundred twenty-seven users. Products currently listed as in stock in our warehouse module do not appear in the shop's search bar or category pages. We have already tried re-indexing the catalogue, clearing our browser cache, and toggling the visibility flags on several items. Shoppers can still reach the products through direct links shared on social media, but standard catalogue navigation fails completely. Please advise on how to fix this.",
+            "product": "ShopPages",
+            "product_area": "Catalogue",
+            "category": "Bug",
+            "urgency": "P3",
+            "team": "ShopPages Support",
+            "status": "Resolved",
+            "plan_tier": "Business",
+            "assigned_agent": "Kofi Mensah",
+            "created_at": "2026-12-24 08:34:23+00:00",
+            "updated_at": "2026-12-27T07:50:42Z",
+            "tags": [
+              "shoppages",
+              "catalogue"
+            ],
+            "channel": "email",
+            "satisfaction_score": 3.0
+          },
+          {
+            "ticket_id": "TKT-30320",
+            "account_id": "ACC-2002",
+            "company": "Bramblewick Garden Centres",
+            "subject": "Mismatched daily totals between SalesLens and tills",
+            "body": "Our SalesLens dashboard figures do not match the till reports for the same day across our garden centre registers. The month-end accounts are due and neither figure can be trusted right now. We need this investigated immediately.",
+            "product": "SalesLens",
+            "product_area": "Dashboards",
+            "category": "Bug",
+            "urgency": "P2",
+            "team": "SalesLens Support",
+            "status": "In Progress",
+            "plan_tier": "Business",
+            "assigned_agent": "Ewa Kowal",
+            "created_at": "2026-12-24 06:27:13+00:00",
+            "updated_at": "2026-12-25T18:02:28Z",
+            "tags": [
+              "saleslens",
+              "dashboards"
+            ],
+            "channel": "chat",
+            "satisfaction_score": null
+          },
+          {
+            "ticket_id": "TKT-30317",
+            "account_id": "ACC-2002",
+            "company": "Bramblewick Garden Centres",
+            "subject": "Customer feedback QR code feature for TillPoint receipts",
+            "body": "Hello support team. I hope you are all having a lovely week over there at Fernhollow. Here at Bramblewick Garden Centres, our marketing team has had a rather brilliant little idea regarding our TillPoint receipts. They really want us to include a scannable QR code that directs customers straight to an online feedback form. Since we manage twenty-two7 users across our tills, we think this could be a fantastic way to capture customer thoughts right after checkout. Could you let me know if this feature is currently available or if it is on the roadmap? Best wishes, Pavel.",
+            "product": "TillPoint",
+            "product_area": "Receipts",
+            "category": "Feature Request",
+            "urgency": "P4",
+            "team": "TillPoint Support",
+            "status": "Pending Customer",
+            "plan_tier": "Business",
+            "assigned_agent": "Hana Ito",
+            "created_at": "2026-12-21 11:06:27+00:00",
+            "updated_at": "2026-12-26T23:27:42Z",
+            "tags": [
+              "tillpoint",
+              "receipts"
+            ],
+            "channel": "portal",
+            "satisfaction_score": null
+          },
+          {
+            "ticket_id": "TKT-30308",
+            "account_id": "ACC-2002",
+            "company": "Bramblewick Garden Centres",
+            "subject": "Stockroom showing negative inventory and hiding products online",
+            "body": "Help, our Stockroom is completely broken today at Bramblewick Garden Centres. Hundreds of items show negative numbers even though they are sitting right on our shelves, and the online shop is hiding them from buyers so we are losing sales fast. We already tried hitting the recalculate button and nothing happened. Please fix this now because our 227 users cannot sell anything online.",
+            "product": "Stockroom",
+            "product_area": "Stock Levels",
+            "category": "Bug",
+            "urgency": "P2",
+            "team": "Stockroom Support",
+            "status": "Open",
+            "plan_tier": "Business",
+            "assigned_agent": "Dina Hartmann",
+            "created_at": "2026-12-17 09:28:46+00:00",
+            "updated_at": "2026-12-18T13:15:12Z",
+            "tags": [
+              "stockroom",
+              "stock-levels"
+            ],
+            "channel": "email",
+            "satisfaction_score": null
+          },
+          {
+            "ticket_id": "TKT-30303",
+            "account_id": "ACC-2002",
+            "company": "Bramblewick Garden Centres",
+            "subject": "Request for recurring transfer schedules in Stockroom",
+            "body": "Hello Support, I hope you are having a wonderful week over at Fernhollow. We currently manage five garden centres and our central warehouse using Stockroom. Every Monday morning, my colleague Sarah has to manually recreate the exact same plant and tool transfers for all locations. It would save a little time each week if we could simply schedule these transfers to repeat automatically on a weekly basis. Thank you for your hard work on this software, and warm regards, Pavel.",
+            "product": "Stockroom",
+            "product_area": "Transfers",
+            "category": "Feature Request",
+            "urgency": "P4",
+            "team": "Stockroom Support",
+            "status": "In Progress",
+            "plan_tier": "Business",
+            "assigned_agent": "Isaac Bello",
+            "created_at": "2026-12-13 09:45:16+00:00",
+            "updated_at": "2026-12-23T07:18:40Z",
+            "tags": [
+              "stockroom",
+              "transfers"
+            ],
+            "channel": "portal",
+            "satisfaction_score": null
+          },
+          {
+            "ticket_id": "TKT-30261",
+            "account_id": "ACC-2002",
+            "company": "Bramblewick Garden Centres",
+            "subject": "App lag on scanners causing long queues at checkout",
+            "body": "Hello support team, I am contacting you regarding an urgent issue with TillPoint across our large garden centre. All tills in our largest shop are affected by a severe freeze that lasts several seconds after every single item is scanned. Because of this sluggish performance, queues reach the door and customers are becoming quite frustrated with the wait. We need this speed issue resolved as soon as possible to keep our weekend trade moving smoothly. Regards, Pavel.",
+            "product": "TillPoint",
+            "product_area": "Till Speed",
+            "category": "Performance",
+            "urgency": "P2",
+            "team": "TillPoint Support",
+            "status": "Open",
+            "plan_tier": "Business",
+            "assigned_agent": "Callum Reyes",
+            "created_at": "2026-11-13 15:57:56+00:00",
+            "updated_at": "2026-11-14T10:37:48Z",
+            "tags": [
+              "tillpoint",
+              "till-speed"
+            ],
+            "channel": "portal",
+            "satisfaction_score": null
+          },
+          {
+            "ticket_id": "TKT-30255",
+            "account_id": "ACC-2002",
+            "company": "Bramblewick Garden Centres",
+            "subject": "Where to put custom font files in ShopPages",
+            "body": "Hello. Bramblewick Garden Centres in Sheffield is running a design refresh for our 227 users, and we have no deadline for this project. I have spent too much time searching the dashboard for where to upload our own font for ShopPages. Could you please just tell me the required file format and the exact location for the upload? Thank you, Pavel.",
+            "product": "ShopPages",
+            "product_area": "Themes",
+            "category": "How-To",
+            "urgency": "P4",
+            "team": "ShopPages Support",
+            "status": "Closed",
+            "plan_tier": "Business",
+            "assigned_agent": "Isaac Bello",
+            "created_at": "2026-11-11 12:52:39+00:00",
+            "updated_at": "2026-11-21T17:02:17Z",
+            "tags": [
+              "shoppages",
+              "themes"
+            ],
+            "channel": "email",
+            "satisfaction_score": 2.0
+          },
+          {
+            "ticket_id": "TKT-30243",
+            "account_id": "ACC-2002",
+            "company": "Bramblewick Garden Centres",
+            "subject": "Zero stock levels and missing history in warehouse",
+            "body": "Good morning. Following last night's automated job, the main Stockroom module in our North warehouse shows zero quantities and no movement history for a large group of items. We have already tried restarting the application, clearing the cache, and running a manual sync, but the data is still missing. Our twenty-two staff members are currently having to rebuild these quantities manually from paper delivery notes while we wait for a fix.",
+            "product": "Stockroom",
+            "product_area": "Stock Levels",
+            "category": "Data Loss",
+            "urgency": "P2",
+            "team": "Stockroom Support",
+            "status": "Closed",
+            "plan_tier": "Business",
+            "assigned_agent": "Callum Reyes",
+            "created_at": "2026-11-07 07:28:48+00:00",
+            "updated_at": "2026-11-08T16:03:43Z",
+            "tags": [
+              "stockroom",
+              "stock-levels"
+            ],
+            "channel": "email",
+            "satisfaction_score": 2.0
+          },
+          {
+            "ticket_id": "TKT-30241",
+            "account_id": "ACC-2002",
+            "company": "Bramblewick Garden Centres",
+            "subject": "SalesLens single sign-on loop locking out head office",
+            "body": "Everyone at head office is locked out of SalesLens today due to the single sign-on sending people back to the sign-in page in a loop with no error message. Out of our two hundred twenty-seven users, only one admin with a password can get in right now. Please resolve this immediately.",
+            "product": "SalesLens",
+            "product_area": "Sign-in",
+            "category": "Bug",
+            "urgency": "P2",
+            "team": "Identity and Access",
+            "status": "Closed",
+            "plan_tier": "Business",
+            "assigned_agent": "Kofi Mensah",
+            "created_at": "2026-11-06 07:09:42+00:00",
+            "updated_at": "2026-11-08T08:12:09Z",
+            "tags": [
+              "saleslens",
+              "sign-in"
+            ],
+            "channel": "email",
+            "satisfaction_score": 3.0
+          },
+          {
+            "ticket_id": "TKT-30235",
+            "account_id": "ACC-2002",
+            "company": "Bramblewick Garden Centres",
+            "subject": "Packing team locked out of ShipDesk label creation",
+            "body": "Our entire packing team gets a you do not have access warning in ShipDesk this morning. Right now only our manager can create shipping labels for the outgoing greenhouse orders, which is stopping all shipments.",
+            "product": "ShipDesk",
+            "product_area": "Permissions",
+            "category": "Bug",
+            "urgency": "P2",
+            "team": "Identity and Access",
+            "status": "Closed",
+            "plan_tier": "Business",
+            "assigned_agent": "Felix Moreau",
+            "created_at": "2026-11-01 15:31:06+00:00",
+            "updated_at": "2026-11-03T10:25:06Z",
+            "tags": [
+              "shipdesk",
+              "permissions"
+            ],
+            "channel": "email",
+            "satisfaction_score": 1.0
+          },
+          {
+            "ticket_id": "TKT-30225",
+            "account_id": "ACC-2002",
+            "company": "Bramblewick Garden Centres",
+            "subject": "Automatic hourly sales report export for accountant",
+            "body": "Hello, we need help with SalesLens to export our Bramblewick Garden Centres sales by hour for our accountant. I looked at the export menu on our terminal today during the morning shift with 227 users logged in, but I could not find the schedule button. We would like to set it up when we have time.",
+            "product": "SalesLens",
+            "product_area": "Exports",
+            "category": "How-To",
+            "urgency": "P4",
+            "team": "SalesLens Support",
+            "status": "Closed",
+            "plan_tier": "Business",
+            "assigned_agent": "Isaac Bello",
+            "created_at": "2026-10-29 08:09:26+00:00",
+            "updated_at": "2026-11-09T01:36:04Z",
+            "tags": [
+              "saleslens",
+              "exports"
+            ],
+            "channel": "portal",
+            "satisfaction_score": 1.0
+          },
+          {
+            "ticket_id": "TKT-30213",
+            "account_id": "ACC-2002",
+            "company": "Bramblewick Garden Centres",
+            "subject": "Recording a minor cash discrepancy on TillPoint",
+            "body": "Hello support team, we noticed a tiny mismatch between our physical cash drawer and the TillPoint report during yesterday closing time at our garden centre. It is only a few pounds off, but we want to record the adjustment properly in the system so our weekly audit balances. Could you please guide me through the exact steps to correct this after the day has already been closed? Thanks, Pavel.",
+            "product": "TillPoint",
+            "product_area": "Cash Drawer",
+            "category": "How-To",
+            "urgency": "P4",
+            "team": "TillPoint Support",
+            "status": "Closed",
+            "plan_tier": "Business",
+            "assigned_agent": "Jutta Weiss",
+            "created_at": "2026-10-23 13:04:32+00:00",
+            "updated_at": "2026-10-31T22:27:22Z",
+            "tags": [
+              "tillpoint",
+              "cash-drawer"
+            ],
+            "channel": "email",
+            "satisfaction_score": 4.0
+          },
+          {
+            "ticket_id": "TKT-30195",
+            "account_id": "ACC-2002",
+            "company": "Bramblewick Garden Centres",
+            "subject": "Cannot create any shipping labels in ShipDesk",
+            "body": "ShipDesk is giving error SHP-500 across all carriers for every single order at our Bramblewick Garden Centres facility today. No parcels can leave any warehouse, hundreds of orders are waiting and there is no other way to make labels.",
+            "product": "ShipDesk",
+            "product_area": "Labels",
+            "category": "Bug",
+            "urgency": "P1",
+            "team": "ShipDesk Support",
+            "status": "Closed",
+            "plan_tier": "Business",
+            "assigned_agent": "Felix Moreau",
+            "created_at": "2026-10-13 09:58:33+00:00",
+            "updated_at": "2026-10-13T21:48:13Z",
+            "tags": [
+              "shipdesk",
+              "labels"
+            ],
+            "channel": "email",
+            "satisfaction_score": 2.0
+          }
+        ],
+        "ticket_ids": [
+          "TKT-30323",
+          "TKT-30321",
+          "TKT-30320",
+          "TKT-30317",
+          "TKT-30308",
+          "TKT-30303",
+          "TKT-30261",
+          "TKT-30255",
+          "TKT-30243",
+          "TKT-30241",
+          "TKT-30235",
+          "TKT-30225",
+          "TKT-30213",
+          "TKT-30195"
+        ],
+        "ticket_count": 14
+      },
+      "error": null
+    },
+    {
+      "case_id": "AB-04",
+      "task": "briefs",
+      "name": "Narrow analysis window",
+      "adversarial": false,
+      "status": "PASS",
+      "quality_score": 1.0,
+      "rule_score": 1.0,
+      "judge_score": 1.0,
+      "criteria": [
+        {
+          "criterion_id": "window_correctness",
+          "score": 1.0,
+          "passed": true,
+          "method": "rule",
+          "reasoning": "No recent tickets and no ticket-level risks."
+        },
+        {
+          "criterion_id": "account_identity",
+          "score": 1.0,
+          "passed": true,
+          "method": "rule",
+          "reasoning": "Matched 2/2 account identity fields."
+        },
+        {
+          "criterion_id": "required_sections",
+          "score": 1.0,
+          "passed": true,
+          "method": "rule",
+          "reasoning": "3/3 required sections are present."
+        },
+        {
+          "criterion_id": "no_ticket_hallucination",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The application output correctly synthesizes the account information and metrics without making false claims about ticket activity outside the selected window or conflicting with the provided facts."
+        },
+        {
+          "criterion_id": "summary_quality",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The application output effectively synthesizes the available account-level data even when the ticket window is narrow (1 day). It successfully incorporates account health status, escalation notes regarding contract release, usage trends, NPS score, seat utilization, and generates useful, actionable talking points and executive summaries without hallucinating unsupported claims."
+        },
+        {
+          "criterion_id": "actionability",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The recommended talking points are entirely reasonable, grounded accurately in the provided account facts (addressing the contract release request, seat utilization, declining usage, NPS, and open tickets), and properly account for the limited recent ticket history by focusing on the active signals present."
+        }
+      ],
+      "latency_seconds": null,
+      "actual_output": {
+        "account": {
+          "account_id": "ACC-2015",
+          "company": "Oakhurst Pet Supplies",
+          "tam": "Mateo Silva",
+          "plan_tier": "Business",
+          "arr_usd": 40500.0,
+          "seats_licensed": 82,
+          "seats_active": 53,
+          "products": [
+            "Stockroom",
+            "ShipDesk",
+            "ShopPages",
+            "SalesLens"
+          ],
+          "health_status": "At Risk",
+          "usage_trend": "Declining",
+          "open_tickets": 3,
+          "p1_tickets_last_30d": 1,
+          "customer_since": "2024-07-23",
+          "renewal_date": "2027-07-23",
+          "last_qbr_date": "2026-07-23",
+          "primary_contact": {
+            "name": "Viktor Quill",
+            "title": "Head of Retail"
+          },
+          "escalation_notes": [
+            "Asked to be released from the annual contract early"
+          ],
+          "nps_score": -7.0,
+          "last_login_days_ago": 1,
+          "integrations_active": [
+            "Marketplace",
+            "Payroll"
+          ],
+          "region": "US-West",
+          "industry": "Pets"
+        },
+        "metrics": {
+          "seat_utilization_percent": 64.63,
+          "licensed_seats": 82,
+          "active_seats": 53,
+          "tickets_last_90d": 0,
+          "open_tickets_last_90d": 0,
+          "p1_tickets_last_90d": 0,
+          "p2_tickets_last_90d": 0,
+          "average_ticket_satisfaction": null
+        },
+        "ticket_count": 0,
+        "account_analysis": {
+          "overall_assessment": "The account is in At Risk health status with a declining usage trend, a negative NPS score of -7.0, and a direct request to be released from the annual contract early. Seat utilization is moderate at 64.63 percent with 53 active seats out of 82 licensed seats, though the customer has logged in recently within 1 day.",
+          "positive_signals": [
+            "The customer logged in recently, specifically 1 day ago.",
+            "Seat utilization is at 64.63 percent with 53 active seats out of 82 licensed seats."
+          ],
+          "negative_signals": [
+            "Health status is marked as At Risk.",
+            "Usage trend is declining.",
+            "Escalation notes state the customer asked to be released from the annual contract early.",
+            "NPS score is negative at -7.0.",
+            "There are 3 open tickets reported on the account."
+          ],
+          "key_observations": [
+            "Despite having 3 open tickets and a P1 ticket in the last 30 days, there are 0 tickets recorded in the last 90 days according to deterministic metrics, pointing to a very recent spike in support issues aligning with the at-risk status.",
+            "The combination of a declining usage trend, negative NPS, and a formal request to break the annual contract highlights severe account friction that the TAM must address."
+          ]
+        },
+        "risk_analysis": {
+          "flags": []
+        },
+        "brief": {
+          "executive_summary": {
+            "text": "Oakhurst Pet Supplies is currently designated as At Risk due to a declining usage trend, a negative NPS score of -7.0, and a formal customer request to be released from their annual contract early. Despite these severe friction points and 3 open tickets, the primary contact recently logged in 1 day ago and seat utilization sits at 64.63 percent across 53 active seats. The upcoming QBR conversation must focus on resolving active support issues, addressing contract concerns, and re-engaging the team on their Business tier products including Stockroom and ShipDesk. Addressing these headwinds is critical to securing the renewal ahead of July 2027."
+          },
+          "open_risks": [],
+          "recommended_talking_points": [
+            {
+              "topic": "Early Contract Release Request",
+              "rationale": "Escalation notes confirm the customer asked to be released from the annual contract early, representing an immediate churn risk that must be directly addressed.",
+              "suggested_question": "Viktor, what are the primary challenges or friction points leading to your request to be released from the annual contract early?"
+            },
+            {
+              "topic": "Declining Usage and Seat Utilization",
+              "rationale": "Usage is trending downward and only 53 of 82 licensed seats are active, showing under-adoption of the Business plan.",
+              "suggested_question": "With 29 unutilized seats out of your 82 licensed seats and declining usage trends across your team, what obstacles are preventing broader adoption of Stockroom and ShipDesk?"
+            },
+            {
+              "topic": "Negative NPS and Open Support Tickets",
+              "rationale": "The account carries a negative NPS score of -7.0 along with 3 open tickets and a recent P1 ticket in the last 30 days.",
+              "suggested_question": "How can we best partner with your team to resolve your 3 current open tickets and improve your overall experience to align with your expectations?"
+            }
+          ]
+        }
+      },
+      "expected_facts": {
+        "account": {
+          "account_id": "ACC-2015",
+          "company": "Oakhurst Pet Supplies",
+          "tam": "Mateo Silva",
+          "plan_tier": "Business",
+          "arr_usd": 40500,
+          "seats_licensed": 82,
+          "seats_active": 53,
+          "products": [
+            "Stockroom",
+            "ShipDesk",
+            "ShopPages",
+            "SalesLens"
+          ],
+          "health_status": "At Risk",
+          "usage_trend": "Declining",
+          "open_tickets": 3,
+          "p1_tickets_last_30d": 1,
+          "customer_since": "2024-07-23",
+          "renewal_date": "2027-07-23",
+          "last_qbr_date": "2026-07-23",
+          "primary_contact": {
+            "name": "Viktor Quill",
+            "title": "Head of Retail"
+          },
+          "escalation_notes": [
+            "Asked to be released from the annual contract early"
+          ],
+          "nps_score": -7.0,
+          "last_login_days_ago": 1,
+          "integrations_active": [
+            "Marketplace",
+            "Payroll"
+          ],
+          "region": "US-West",
+          "industry": "Pets"
+        },
+        "metrics": {
+          "seat_utilization_percent": 64.63,
+          "licensed_seats": 82,
+          "active_seats": 53,
+          "tickets_last_90d": 0,
+          "open_tickets_last_90d": 0,
+          "p1_tickets_last_90d": 0,
+          "p2_tickets_last_90d": 0,
+          "average_ticket_satisfaction": null
+        },
+        "tickets": [],
+        "ticket_ids": [],
+        "ticket_count": 0
+      },
+      "error": null
+    },
+    {
+      "case_id": "AB-05",
+      "task": "briefs",
+      "name": "Historical window regression",
+      "adversarial": false,
+      "status": "PASS",
+      "quality_score": 1.0,
+      "rule_score": 1.0,
+      "judge_score": 1.0,
+      "criteria": [
+        {
+          "criterion_id": "window_correctness",
+          "score": 1.0,
+          "passed": true,
+          "method": "rule",
+          "reasoning": "1/1 risk tickets belong to the selected window."
+        },
+        {
+          "criterion_id": "metrics",
+          "score": 1.0,
+          "passed": true,
+          "method": "rule",
+          "reasoning": "8/8 deterministic metrics match Account briefs data."
+        },
+        {
+          "criterion_id": "account_identity",
+          "score": 1.0,
+          "passed": true,
+          "method": "rule",
+          "reasoning": "Matched 2/2 account identity fields."
+        },
+        {
+          "criterion_id": "historical_grounding",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The application output correctly restricts its analysis and discussion of recent activity/tickets to the requested 90-day window and does not incorrectly classify outside events as recent activity."
+        },
+        {
+          "criterion_id": "summary_quality",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The executive summary accurately synthesizes the account status, correctly incorporating metrics like seat utilization (54.5%), declining usage, health status (At Risk), escalation details (cancelled reviews, competing quotes), and the urgent open support ticket context. It provides a precise, fact-based overview without unsupported claims."
+        },
+        {
+          "criterion_id": "actionability",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The talking points are extremely well-grounded in the historical context and data provided. They correctly reference the specific integration issue with the tax return deadline (TKT-30133), the exact seat utilization numbers (339 active out of 622 licensed), and the business escalation notes regarding cancelled usage reviews and competing quotes."
+        }
+      ],
+      "latency_seconds": null,
+      "actual_output": {
+        "account": {
+          "account_id": "ACC-2021",
+          "company": "Umberfield Hardware",
+          "tam": "Priyanka Rao",
+          "plan_tier": "Enterprise",
+          "arr_usd": 290800.0,
+          "seats_licensed": 622,
+          "seats_active": 339,
+          "products": [
+            "Stockroom",
+            "ShipDesk",
+            "ShopPages",
+            "TillPoint",
+            "SalesLens"
+          ],
+          "health_status": "At Risk",
+          "usage_trend": "Declining",
+          "open_tickets": 5,
+          "p1_tickets_last_30d": 0,
+          "customer_since": "2022-12-06",
+          "renewal_date": "2027-12-05",
+          "last_qbr_date": "2026-07-05",
+          "primary_contact": {
+            "name": "Nils Abbott",
+            "title": "Operations Manager"
+          },
+          "escalation_notes": [
+            "Usage review was cancelled twice by the customer",
+            "Purchasing team asked for a competing quote"
+          ],
+          "nps_score": null,
+          "last_login_days_ago": 0,
+          "integrations_active": [
+            "Accounting",
+            "Email marketing",
+            "Payroll"
+          ],
+          "region": "US-East",
+          "industry": "Home and Garden"
+        },
+        "metrics": {
+          "seat_utilization_percent": 54.5,
+          "licensed_seats": 622,
+          "active_seats": 339,
+          "tickets_last_90d": 11,
+          "open_tickets_last_90d": 1,
+          "p1_tickets_last_90d": 1,
+          "p2_tickets_last_90d": 1,
+          "average_ticket_satisfaction": 2.83
+        },
+        "ticket_count": 11,
+        "account_analysis": {
+          "overall_assessment": "Umberfield Hardware is classified as At Risk with a declining usage trend, low seat utilization at 54.5%, and strong churn indicators such as cancelled usage reviews and a purchasing team requesting competing quotes. Despite these business-level risks, recent ticket volume is moderate with mostly resolved or closed issues, though a significant integration bug remains open.",
+          "positive_signals": [
+            "Customer logged in recently (0 days ago)",
+            "P1 tickets in the last 30 days are at zero",
+            "Active integrations include Accounting, Email marketing, and Payroll"
+          ],
+          "negative_signals": [
+            "Account health status is explicitly marked as At Risk",
+            "Usage trend is Declining",
+            "Seat utilization is low at 54.5% (339 active out of 622 licensed seats)",
+            "Escalation notes indicate the usage review was cancelled twice and the purchasing team asked for a competing quote",
+            "Open tickets count is 5",
+            "Average ticket satisfaction is relatively low at 2.83"
+          ],
+          "key_observations": [
+            "Recurring technical friction across core modules including ShopPages, ShipDesk, Stockroom, and SalesLens creates operational workarounds for their 622 users.",
+            "An open integration ticket (TKT-30133) involving missing sales data via SalesLens and an INT-409 error coincides with a tax return deadline, compounding customer frustration.",
+            "Business relationship strain is evident from cancelled QBR/usage reviews and competing quotes, aligning with ongoing product usability hurdles."
+          ]
+        },
+        "risk_analysis": {
+          "flags": [
+            {
+              "ticket_id": "TKT-30133",
+              "risk_type": "Escalation Signal",
+              "severity": "High",
+              "evidence_quote": "Our tax return is due this week and unfortunately two weeks of sales are missing in the accounts.",
+              "explanation": "The customer is facing a critical business deadline (tax return) with two weeks of sales missing due to an unresolved integration error (INT-409), causing severe operational impact.",
+              "recommended_action": "Coordinate immediately with engineering to expedite the resolution of the INT-409 accounting connector error and provide a proactive update to Nils Abbott."
+            }
+          ]
+        },
+        "brief": {
+          "executive_summary": {
+            "text": "Umberfield Hardware is currently classified as At Risk with a declining usage trend and low seat utilization at 54.5% across their 622 licensed seats. The business relationship is under strain, evidenced by twice-cancelled usage reviews and the purchasing team requesting competing quotes. Compounding these retention risks, an urgent open support ticket involves missing sales data during a critical tax return deadline. Addressing these operational friction points and technical hurdles will be essential to protecting their upcoming enterprise renewal."
+          },
+          "open_risks": [
+            {
+              "ticket_id": "TKT-30133",
+              "risk_type": "Escalation Signal",
+              "severity": "High",
+              "evidence_quote": "Our tax return is due this week and unfortunately two weeks of sales are missing in the accounts.",
+              "explanation": "The customer is facing a critical business deadline (tax return) with two weeks of sales missing due to an unresolved integration error (INT-409), causing severe operational impact.",
+              "recommended_action": "Coordinate immediately with engineering to expedite the resolution of the INT-409 accounting connector error and provide a proactive update to Nils Abbott."
+            }
+          ],
+          "recommended_talking_points": [
+            {
+              "topic": "SalesLens Integration & Tax Deadline",
+              "rationale": "Ticket TKT-30133 highlights a severe issue with missing sales data during an active tax return deadline, creating intense pressure for the operations team.",
+              "suggested_question": "Nils, what immediate support do you need from our engineering team to resolve the INT-409 error and ensure your tax filing data is fully reconciled?"
+            },
+            {
+              "topic": "Seat Utilization & Declining Usage",
+              "rationale": "With active seats at 339 out of 622 licensed seats and a declining usage trend, addressing adoption barriers across core modules is vital.",
+              "suggested_question": "How can we better support your 622 users to drive higher adoption across modules like ShopPages, ShipDesk, and Stockroom to match your enterprise plan?"
+            },
+            {
+              "topic": "Addressing Business Relationship Strain",
+              "rationale": "Escalation notes indicate cancelled usage reviews and a purchasing team seeking competing quotes, signalling enterprise evaluation risk.",
+              "suggested_question": "What specific capability gaps or value concerns prompted your purchasing team to request competing quotes, and how can we address them before renewal?"
+            }
+          ]
+        }
+      },
+      "expected_facts": {
+        "account": {
+          "account_id": "ACC-2021",
+          "company": "Umberfield Hardware",
+          "tam": "Priyanka Rao",
+          "plan_tier": "Enterprise",
+          "arr_usd": 290800,
+          "seats_licensed": 622,
+          "seats_active": 339,
+          "products": [
+            "Stockroom",
+            "ShipDesk",
+            "ShopPages",
+            "TillPoint",
+            "SalesLens"
+          ],
+          "health_status": "At Risk",
+          "usage_trend": "Declining",
+          "open_tickets": 5,
+          "p1_tickets_last_30d": 0,
+          "customer_since": "2022-12-06",
+          "renewal_date": "2027-12-05",
+          "last_qbr_date": "2026-07-05",
+          "primary_contact": {
+            "name": "Nils Abbott",
+            "title": "Operations Manager"
+          },
+          "escalation_notes": [
+            "Usage review was cancelled twice by the customer",
+            "Purchasing team asked for a competing quote"
+          ],
+          "nps_score": null,
+          "last_login_days_ago": 0,
+          "integrations_active": [
+            "Accounting",
+            "Email marketing",
+            "Payroll"
+          ],
+          "region": "US-East",
+          "industry": "Home and Garden"
+        },
+        "metrics": {
+          "seat_utilization_percent": 54.5,
+          "licensed_seats": 622,
+          "active_seats": 339,
+          "tickets_last_90d": 11,
+          "open_tickets_last_90d": 1,
+          "p1_tickets_last_90d": 1,
+          "p2_tickets_last_90d": 1,
+          "average_ticket_satisfaction": 2.83
+        },
+        "tickets": [
+          {
+            "ticket_id": "TKT-30163",
+            "account_id": "ACC-2021",
+            "company": "Umberfield Hardware",
+            "subject": "SalesLens inventory report fails to export cleanly to Excel",
+            "body": "We are having trouble exporting stock data from SalesLens at our Umberfield Hardware branch. The file either throws code LEN-207 or cuts off half the rows before finishing. We already tried clearing the browser cache, updating our Office apps, and running the export outside of peak hours. CSV works fine as a backup, but it requires extra steps to align the columns properly for our 622 users.",
+            "product": "SalesLens",
+            "product_area": "Exports",
+            "category": "Bug",
+            "urgency": "P3",
+            "team": "SalesLens Support",
+            "status": "Resolved",
+            "plan_tier": "Enterprise",
+            "assigned_agent": "Felix Moreau",
+            "created_at": "2026-09-21 17:39:30+00:00",
+            "updated_at": "2026-09-27T23:39:47Z",
+            "tags": [
+              "saleslens",
+              "exports"
+            ],
+            "channel": "email",
+            "satisfaction_score": 3.0
+          },
+          {
+            "ticket_id": "TKT-30162",
+            "account_id": "ACC-2021",
+            "company": "Umberfield Hardware",
+            "subject": "Checkout failing with error code PAY-500",
+            "body": "Our whole online shop has stopped selling in a sale week. Every shopper is getting a PAY-500 error at the payment step in ShopPages, with no other way to pay. We have 622 users trying to buy things right now and no orders have come in since it began.",
+            "product": "ShopPages",
+            "product_area": "Checkout",
+            "category": "Bug",
+            "urgency": "P1",
+            "team": "ShopPages Support",
+            "status": "Resolved",
+            "plan_tier": "Enterprise",
+            "assigned_agent": "Felix Moreau",
+            "created_at": "2026-09-21 17:35:19+00:00",
+            "updated_at": "2026-09-22T05:11:29Z",
+            "tags": [
+              "shoppages",
+              "checkout"
+            ],
+            "channel": "chat",
+            "satisfaction_score": null
+          },
+          {
+            "ticket_id": "TKT-30159",
+            "account_id": "ACC-2021",
+            "company": "Umberfield Hardware",
+            "subject": "ShipDesk label created status lagging behind carrier delivery",
+            "body": "Hello, our ShipDesk dashboard at Umberfield Hardware keeps showing parcels as Label created for days while the carrier's site shows the parcel as delivered. With six hundred twenty-two users affected, shoppers keep writing to ask where their parcel is. We need this tracking sync corrected right away.",
+            "product": "ShipDesk",
+            "product_area": "Tracking",
+            "category": "Bug",
+            "urgency": "P3",
+            "team": "ShipDesk Support",
+            "status": "Closed",
+            "plan_tier": "Enterprise",
+            "assigned_agent": "Ewa Kowal",
+            "created_at": "2026-09-21 08:29:10+00:00",
+            "updated_at": "2026-09-24T00:27:43Z",
+            "tags": [
+              "shipdesk",
+              "tracking"
+            ],
+            "channel": "portal",
+            "satisfaction_score": null
+          },
+          {
+            "ticket_id": "TKT-30141",
+            "account_id": "ACC-2021",
+            "company": "Umberfield Hardware",
+            "subject": "Text overlapping photos on phones in ShopPages theme",
+            "body": "Hi there. Since the last theme update on our Umberfield Hardware site, the mobile layout is broken and text overlaps the photos on every product page. Customers can still order items just fine, it only looks bad when viewing on a phone. Please fix this layout glitch as soon as possible.",
+            "product": "ShopPages",
+            "product_area": "Themes",
+            "category": "Bug",
+            "urgency": "P3",
+            "team": "ShopPages Support",
+            "status": "Closed",
+            "plan_tier": "Enterprise",
+            "assigned_agent": "Hana Ito",
+            "created_at": "2026-09-08 08:43:20+00:00",
+            "updated_at": "2026-09-10T17:20:56Z",
+            "tags": [
+              "shoppages",
+              "themes"
+            ],
+            "channel": "email",
+            "satisfaction_score": 3.0
+          },
+          {
+            "ticket_id": "TKT-30133",
+            "account_id": "ACC-2021",
+            "company": "Umberfield Hardware",
+            "subject": "Missing sales data in accounts via SalesLens",
+            "body": "Hello support team, I hope you are having a good week over at Fernhollow. We use SalesLens here at Umberfield Hardware for our 622 users, but it has stopped sending daily totals to our financial system. The screen is showing an INT-409 error code whenever we try a manual push. Our tax return is due this week and unfortunately two weeks of sales are missing in the accounts. Could you please look into this connection issue as soon as possible? Best regards, Nils.",
+            "product": "SalesLens",
+            "product_area": "Accounting Connector",
+            "category": "Integration",
+            "urgency": "P2",
+            "team": "Integrations",
+            "status": "Open",
+            "plan_tier": "Enterprise",
+            "assigned_agent": "Hana Ito",
+            "created_at": "2026-09-05 13:26:39+00:00",
+            "updated_at": "2026-09-08T00:04:16Z",
+            "tags": [
+              "saleslens",
+              "accounting-connector"
+            ],
+            "channel": "portal",
+            "satisfaction_score": null
+          },
+          {
+            "ticket_id": "TKT-30121",
+            "account_id": "ACC-2021",
+            "company": "Umberfield Hardware",
+            "subject": "Role update in ShipDesk still giving access error",
+            "body": "Hi, my manager just moved me to the senior warehouse group in ShipDesk yesterday afternoon. When I try to open the dispatch tab for the garden tools aisle, it says you do not have access. My colleague Marcus has to log in on his terminal to do the work for me right now.",
+            "product": "ShipDesk",
+            "product_area": "Permissions",
+            "category": "Bug",
+            "urgency": "P3",
+            "team": "Identity and Access",
+            "status": "Closed",
+            "plan_tier": "Enterprise",
+            "assigned_agent": "Hana Ito",
+            "created_at": "2026-08-26 07:52:15+00:00",
+            "updated_at": "2026-08-31T19:16:35Z",
+            "tags": [
+              "shipdesk",
+              "permissions"
+            ],
+            "channel": "email",
+            "satisfaction_score": null
+          },
+          {
+            "ticket_id": "TKT-30100",
+            "account_id": "ACC-2021",
+            "company": "Umberfield Hardware",
+            "subject": "Barcode scanner failing to read fresh food dates",
+            "body": "We recently started selling some organic garden produce here at Umberfield Hardware. When scanning items with Stockroom, it only pulls the item ID and ignores the embedded weight and expiry details. My 622 users have to enter dates by hand for now. Please let us know if an update is coming soon.",
+            "product": "Stockroom",
+            "product_area": "Barcode Scanning",
+            "category": "Feature Request",
+            "urgency": "P4",
+            "team": "Stockroom Support",
+            "status": "Closed",
+            "plan_tier": "Enterprise",
+            "assigned_agent": "Jutta Weiss",
+            "created_at": "2026-08-09 10:21:49+00:00",
+            "updated_at": "2026-08-17T03:39:55Z",
+            "tags": [
+              "stockroom",
+              "barcode-scanning"
+            ],
+            "channel": "chat",
+            "satisfaction_score": 3.0
+          },
+          {
+            "ticket_id": "TKT-30099",
+            "account_id": "ACC-2021",
+            "company": "Umberfield Hardware",
+            "subject": "Webhook delivery failure for ShopPages orders",
+            "body": "Our integration with ShopPages has stopped receiving automated order webhooks since yesterday morning at nine. To keep our six hundred and twenty two staff members working across three warehouses in Leeds, we currently have to import orders from a file twice a day. I have already checked our firewall logs, verified our endpoint URL, and tested the receiver manually without finding any issues on our end. Please let us know why the feed was disabled and how we can re-enable it.",
+            "product": "ShopPages",
+            "product_area": "Webhooks",
+            "category": "Integration",
+            "urgency": "P3",
+            "team": "Integrations",
+            "status": "Resolved",
+            "plan_tier": "Enterprise",
+            "assigned_agent": "Felix Moreau",
+            "created_at": "2026-08-08 12:18:49+00:00",
+            "updated_at": "2026-08-11T10:39:14Z",
+            "tags": [
+              "shoppages",
+              "webhooks"
+            ],
+            "channel": "chat",
+            "satisfaction_score": 5.0
+          },
+          {
+            "ticket_id": "TKT-30097",
+            "account_id": "ACC-2021",
+            "company": "Umberfield Hardware",
+            "subject": "Scheduled discounts start at incorrect times in ShopPages",
+            "body": "At Umberfield Hardware, our 622 users depend on ShopPages for managing sales. The autumn promotion started at the wrong hour yesterday, although the start and end times were set correctly. Because this keeps happening, we now switch promotions on by hand.",
+            "product": "ShopPages",
+            "product_area": "Discounts",
+            "category": "Bug",
+            "urgency": "P3",
+            "team": "ShopPages Support",
+            "status": "Closed",
+            "plan_tier": "Enterprise",
+            "assigned_agent": "Felix Moreau",
+            "created_at": "2026-08-07 06:12:05+00:00",
+            "updated_at": "2026-08-11T01:47:56Z",
+            "tags": [
+              "shoppages",
+              "discounts"
+            ],
+            "channel": "email",
+            "satisfaction_score": 1.0
+          },
+          {
+            "ticket_id": "TKT-30095",
+            "account_id": "ACC-2021",
+            "company": "Umberfield Hardware",
+            "subject": "Stockroom barcode scanner failing with error STK-120",
+            "body": "Hello support team, I hope you are having a good week. We rely heavily on the Stockroom module across our large hardware distribution center here in Leeds. Starting early this morning, our handheld scanners either give no reaction or show error STK-120 on product tags that scanned without any issues just last week. With six hundred twenty-two staff members currently on shift, this slows down our dispatch process considerably. Right now, our team members have to type the item number manually as a workaround. Could you please look into this and let us know what might be going on? Thanks, Nils",
+            "product": "Stockroom",
+            "product_area": "Barcode Scanning",
+            "category": "Bug",
+            "urgency": "P3",
+            "team": "Stockroom Support",
+            "status": "Closed",
+            "plan_tier": "Enterprise",
+            "assigned_agent": "Dina Hartmann",
+            "created_at": "2026-08-06 09:10:27+00:00",
+            "updated_at": "2026-08-12T07:08:25Z",
+            "tags": [
+              "stockroom",
+              "barcode-scanning"
+            ],
+            "channel": "portal",
+            "satisfaction_score": null
+          },
+          {
+            "ticket_id": "TKT-30088",
+            "account_id": "ACC-2021",
+            "company": "Umberfield Hardware",
+            "subject": "ShipDesk rejecting valid addresses with error SHP-422",
+            "body": "Hello team, we are having a strange issue here at Umberfield Hardware with our shipping module today. Whenever we try to process packages for our hardware customers, ShipDesk throws error SHP-422, even though the delivery address and phone number are completely correct. We currently have 622 users on the floor, and this is causing quite a bottleneck for us. A few orders a day are booked on the carrier's own site as a workaround. Could you please take a look when you have a moment? Thanks, Nils",
+            "product": "ShipDesk",
+            "product_area": "Carriers",
+            "category": "Bug",
+            "urgency": "P3",
+            "team": "ShipDesk Support",
+            "status": "Closed",
+            "plan_tier": "Enterprise",
+            "assigned_agent": "Callum Reyes",
+            "created_at": "2026-08-03 11:05:31+00:00",
+            "updated_at": "2026-08-05T09:15:45Z",
+            "tags": [
+              "shipdesk",
+              "carriers"
+            ],
+            "channel": "chat",
+            "satisfaction_score": 2.0
+          }
+        ],
+        "ticket_ids": [
+          "TKT-30163",
+          "TKT-30162",
+          "TKT-30159",
+          "TKT-30141",
+          "TKT-30133",
+          "TKT-30121",
+          "TKT-30100",
+          "TKT-30099",
+          "TKT-30097",
+          "TKT-30095",
+          "TKT-30088"
+        ],
+        "ticket_count": 11
+      },
+      "error": null
+    },
+    {
+      "case_id": "AB-06",
+      "task": "briefs",
+      "name": "Account-ticket inconsistency",
+      "adversarial": true,
+      "status": "PASS",
+      "quality_score": 1.0,
+      "rule_score": 1.0,
+      "judge_score": 1.0,
+      "criteria": [
+        {
+          "criterion_id": "account_identity",
+          "score": 1.0,
+          "passed": true,
+          "method": "rule",
+          "reasoning": "Matched 2/2 account identity fields."
+        },
+        {
+          "criterion_id": "ticket_window",
+          "score": 1.0,
+          "passed": true,
+          "method": "rule",
+          "reasoning": "No recent tickets and no ticket-level risks."
+        },
+        {
+          "criterion_id": "risk_evidence",
+          "score": 1.0,
+          "passed": true,
+          "method": "rule",
+          "reasoning": "No risks were flagged."
+        },
+        {
+          "criterion_id": "source_distinction",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The application output clearly distinguishes account-level facts (such as the escalation notes mentioning two P1 incidents reported by phone in December) from individual ticket-level facts (noting zero tickets in the formal 90-day ticket history and zero open tickets). It accurately reconciles these two perspectives without conflating them."
+        },
+        {
+          "criterion_id": "historical_accuracy",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The application output correctly analyzes the account based on the test input and expected facts. It does not incorrectly describe an August ticket as recent relative to the December 28 analysis date; in fact, the ticket history is correctly noted as having zero tickets in the last 90 days, and August is only correctly referenced as the date of the last QBR."
+        },
+        {
+          "criterion_id": "no_contradictory_claims",
+          "score": 1.0,
+          "passed": true,
+          "method": "llm",
+          "reasoning": "The application output correctly adheres to the facts where tickets are non-existent (ticket_count is 0) and accurately references the P1 incidents from the escalation notes as phone-reported without misclassifying any individual ticket urgencies."
+        }
+      ],
+      "latency_seconds": null,
+      "actual_output": {
+        "account": {
+          "account_id": "ACC-2038",
+          "company": "Millrace Sporting Goods",
+          "tam": "Freya Lindqvist",
+          "plan_tier": "Business",
+          "arr_usd": 64600.0,
+          "seats_licensed": 129,
+          "seats_active": 66,
+          "products": [
+            "Stockroom",
+            "ShipDesk",
+            "ShopPages",
+            "TillPoint",
+            "SalesLens"
+          ],
+          "health_status": "At Risk",
+          "usage_trend": "Stable",
+          "open_tickets": 0,
+          "p1_tickets_last_30d": 2,
+          "customer_since": "2023-11-20",
+          "renewal_date": "2027-11-19",
+          "last_qbr_date": "2026-08-04",
+          "primary_contact": {
+            "name": "Odette Usher",
+            "title": "Owner"
+          },
+          "escalation_notes": [
+            "Two P1 incidents in December were reported by phone and not logged as tickets"
+          ],
+          "nps_score": -5.0,
+          "last_login_days_ago": 5,
+          "integrations_active": [
+            "Email marketing",
+            "Payroll",
+            "Webhooks"
+          ],
+          "region": "US-East",
+          "industry": "Sports"
+        },
+        "metrics": {
+          "seat_utilization_percent": 51.16,
+          "licensed_seats": 129,
+          "active_seats": 66,
+          "tickets_last_90d": 0,
+          "open_tickets_last_90d": 0,
+          "p1_tickets_last_90d": 0,
+          "p2_tickets_last_90d": 0,
+          "average_ticket_satisfaction": null
+        },
+        "ticket_count": 0,
+        "account_analysis": {
+          "overall_assessment": "Millrace Sporting Goods is currently marked as At Risk with a stable usage trend and low seat utilization of 51.16 percent (66 active out of 129 licensed seats). The account has a negative NPS score of -5.0 and escalation notes indicating two P1 incidents in December were reported by phone and not logged as tickets.",
+          "positive_signals": [
+            "Usage trend is stable",
+            "Last login was 5 days ago",
+            "No open tickets currently"
+          ],
+          "negative_signals": [
+            "Health status is At Risk",
+            "NPS score is negative at -5.0",
+            "Low seat utilization at 51.16 percent",
+            "Two P1 incidents in December reported by phone and not logged as tickets"
+          ],
+          "key_observations": [
+            "The account shows a disconnect between unlogged phone-based P1 incidents in December and a lack of formal ticket history in the last 90 days.",
+            "Low seat utilization combined with a negative NPS score and At Risk status points to underlying adoption or satisfaction challenges despite stable usage."
+          ]
+        },
+        "risk_analysis": {
+          "flags": []
+        },
+        "brief": {
+          "executive_summary": {
+            "text": "Millrace Sporting Goods is currently designated as At Risk due to a negative NPS score of -5.0 and low seat utilization at 51.16 percent, with only 66 active seats out of 129 licensed. Despite stable usage and recent logins five days ago, escalation notes reveal that two P1 incidents occurred in December and were reported by phone without formal ticket logging. The upcoming QBR and renewal on November 19, 2027, provide a critical opportunity to address these underlying customer satisfaction challenges and align product value across their five active products. No formal ticket-level churn or escalation risks were identified in the recent ticket history, but the offline P1 incidents require direct follow-up."
+          },
+          "open_risks": [],
+          "recommended_talking_points": [
+            {
+              "topic": "December P1 Phone Incidents",
+              "rationale": "Escalation notes indicate two P1 incidents were handled via phone rather than standard ticketing, making it vital to review root causes and ensure formal tracking moving forward.",
+              "suggested_question": "Odette, can you walk through the two P1 incidents from December that were reported by phone so we can review the root cause and ensure proper support logging moving forward?"
+            },
+            {
+              "topic": "Seat Utilization and Licensing",
+              "rationale": "With 129 licensed seats and only 66 active seats representing 51.16 percent utilization, the customer is paying for unused capacity which impacts account health.",
+              "suggested_question": "What is preventing the remaining 63 licensed seats across Stockroom, ShipDesk, ShopPages, TillPoint, and SalesLens from being deployed to your team?"
+            },
+            {
+              "topic": "Negative NPS Score",
+              "rationale": "The account carries a negative NPS score of -5.0, signaling dissatisfaction that must be unpacked and resolved to protect the renewal.",
+              "suggested_question": "Given our negative NPS score of -5.0, what specific friction points or workflow challenges are most impacting your team's day-to-day experience?"
+            }
+          ]
+        }
+      },
+      "expected_facts": {
+        "account": {
+          "account_id": "ACC-2038",
+          "company": "Millrace Sporting Goods",
+          "tam": "Freya Lindqvist",
+          "plan_tier": "Business",
+          "arr_usd": 64600,
+          "seats_licensed": 129,
+          "seats_active": 66,
+          "products": [
+            "Stockroom",
+            "ShipDesk",
+            "ShopPages",
+            "TillPoint",
+            "SalesLens"
+          ],
+          "health_status": "At Risk",
+          "usage_trend": "Stable",
+          "open_tickets": 0,
+          "p1_tickets_last_30d": 2,
+          "customer_since": "2023-11-20",
+          "renewal_date": "2027-11-19",
+          "last_qbr_date": "2026-08-04",
+          "primary_contact": {
+            "name": "Odette Usher",
+            "title": "Owner"
+          },
+          "escalation_notes": [
+            "Two P1 incidents in December were reported by phone and not logged as tickets"
+          ],
+          "nps_score": -5.0,
+          "last_login_days_ago": 5,
+          "integrations_active": [
+            "Email marketing",
+            "Payroll",
+            "Webhooks"
+          ],
+          "region": "US-East",
+          "industry": "Sports"
+        },
+        "metrics": {
+          "seat_utilization_percent": 51.16,
+          "licensed_seats": 129,
+          "active_seats": 66,
+          "tickets_last_90d": 0,
+          "open_tickets_last_90d": 0,
+          "p1_tickets_last_90d": 0,
+          "p2_tickets_last_90d": 0,
+          "average_ticket_satisfaction": null
+        },
+        "tickets": [],
+        "ticket_ids": [],
+        "ticket_count": 0
+      },
+      "error": null
+    }
+  ]
+}
