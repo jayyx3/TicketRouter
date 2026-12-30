@@ -1,0 +1,16 @@
+google-auth
+langchain
+langchain-google-genai
+langchain-core
+langchain-community
+langchain-chroma
+rank-bm25
+flashrank
+langgraph
+pydantic
+fastapi
+numpy
+pandas>=2.3,<3
+python-dotenv
+requests
+uvicorn
