@@ -1,0 +1,1424 @@
+[
+  {
+    "account_id": "ACC-2001",
+    "company": "Alder & Finch Books",
+    "tam": "Freya Lindqvist",
+    "plan_tier": "Professional",
+    "arr_usd": 8100,
+    "seats_licensed": 19,
+    "seats_active": 18,
+    "products": [
+      "Stockroom",
+      "ShopPages",
+      "TillPoint"
+    ],
+    "health_status": "Healthy",
+    "usage_trend": "Stable",
+    "open_tickets": 0,
+    "p1_tickets_last_30d": 0,
+    "customer_since": "2023-10-26",
+    "renewal_date": "2027-10-25",
+    "last_qbr_date": "2026-11-06",
+    "primary_contact": {
+      "name": "Una Tamm",
+      "title": "E-commerce Lead"
+    },
+    "escalation_notes": [],
+    "nps_score": 66,
+    "last_login_days_ago": 4,
+    "integrations_active": [
+      "Accounting",
+      "Loyalty",
+      "Marketplace",
+      "Webhooks"
+    ],
+    "region": "UK",
+    "industry": "Books"
+  },
+  {
+    "account_id": "ACC-2002",
+    "company": "Bramblewick Garden Centres",
+    "tam": "Priyanka Rao",
+    "plan_tier": "Business",
+    "arr_usd": 114900,
+    "seats_licensed": 227,
+    "seats_active": 126,
+    "products": [
+      "Stockroom",
+      "ShipDesk",
+      "ShopPages",
+      "TillPoint",
+      "SalesLens"
+    ],
+    "health_status": "At Risk",
+    "usage_trend": "Stable",
+    "open_tickets": 6,
+    "p1_tickets_last_30d": 0,
+    "customer_since": "2022-06-24",
+    "renewal_date": "2027-06-23",
+    "last_qbr_date": "2026-08-12",
+    "primary_contact": {
+      "name": "Pavel Vance",
+      "title": "IT Manager"
+    },
+    "escalation_notes": [
+      "Finance director asked for a lower price at renewal",
+      "Operations lead is comparing two other suppliers"
+    ],
+    "nps_score": -24,
+    "last_login_days_ago": 2,
+    "integrations_active": [
+      "Accounting",
+      "Loyalty",
+      "Webhooks"
+    ],
+    "region": "UK",
+    "industry": "Home and Garden"
+  },
+  {
+    "account_id": "ACC-2003",
+    "company": "Cobalt Cycle Works",
+    "tam": "Freya Lindqvist",
+    "plan_tier": "Professional",
+    "arr_usd": 24000,
+    "seats_licensed": 58,
+    "seats_active": 48,
+    "products": [
+      "Stockroom",
+      "ShipDesk",
+      "ShopPages"
+    ],
+    "health_status": "Healthy",
+    "usage_trend": "Stable",
+    "open_tickets": 1,
+    "p1_tickets_last_30d": 0,
+    "customer_since": "2023-12-08",
+    "renewal_date": "2027-12-07",
+    "last_qbr_date": "2026-12-03",
+    "primary_contact": {
+      "name": "Viktor Whitlock",
+      "title": "Finance Director"
+    },
+    "escalation_notes": [],
+    "nps_score": 31,
+    "last_login_days_ago": 6,
+    "integrations_active": [
+      "Email marketing",
+      "Loyalty",
+      "Webhooks"
+    ],
+    "region": "EU-West",
+    "industry": "Sports"
+  },
+  {
+    "account_id": "ACC-2004",
+    "company": "Dunmarrow Outdoor",
+    "tam": "Freya Lindqvist",
+    "plan_tier": "Enterprise",
+    "arr_usd": 206300,
+    "seats_licensed": 392,
+    "seats_active": 314,
+    "products": [
+      "Stockroom",
+      "ShipDesk",
+      "ShopPages",
+      "TillPoint",
+      "SalesLens"
+    ],
+    "health_status": "Healthy",
+    "usage_trend": "Increasing",
+    "open_tickets": 0,
+    "p1_tickets_last_30d": 0,
+    "customer_since": "2024-04-05",
+    "renewal_date": "2027-04-05",
+    "last_qbr_date": "2026-11-01",
+    "primary_contact": {
+      "name": "Una Pryce",
+      "title": "Owner"
+    },
+    "escalation_notes": [],
+    "nps_score": 46,
+    "last_login_days_ago": 6,
+    "integrations_active": [
+      "Accounting",
+      "Email marketing",
+      "Loyalty",
+      "Webhooks"
+    ],
+    "region": "US-East",
+    "industry": "Sports"
+  },
+  {
+    "account_id": "ACC-2005",
+    "company": "Elmhollow Pharmacy Group",
+    "tam": "Freya Lindqvist",
+    "plan_tier": "Enterprise",
+    "arr_usd": 306100,
+    "seats_licensed": 529,
+    "seats_active": 251,
+    "products": [
+      "Stockroom",
+      "ShipDesk",
+      "TillPoint",
+      "SalesLens"
+    ],
+    "health_status": "At Risk",
+    "usage_trend": "Stable",
+    "open_tickets": 3,
+    "p1_tickets_last_30d": 0,
+    "customer_since": "2022-10-01",
+    "renewal_date": "2027-09-30",
+    "last_qbr_date": "2026-08-28",
+    "primary_contact": {
+      "name": "Nils Pryce",
+      "title": "Head of Retail"
+    },
+    "escalation_notes": [
+      "Chief operating officer asked for a written recovery plan"
+    ],
+    "nps_score": -26,
+    "last_login_days_ago": 6,
+    "integrations_active": [
+      "Payroll"
+    ],
+    "region": "UK",
+    "industry": "Health"
+  },
+  {
+    "account_id": "ACC-2006",
+    "company": "Fennimore Shoes",
+    "tam": "Mateo Silva",
+    "plan_tier": "Business",
+    "arr_usd": 122900,
+    "seats_licensed": 249,
+    "seats_active": 240,
+    "products": [
+      "Stockroom",
+      "ShipDesk",
+      "ShopPages",
+      "TillPoint"
+    ],
+    "health_status": "Healthy",
+    "usage_trend": "Increasing",
+    "open_tickets": 1,
+    "p1_tickets_last_30d": 0,
+    "customer_since": "2024-08-02",
+    "renewal_date": "2027-08-02",
+    "last_qbr_date": "2026-10-26",
+    "primary_contact": {
+      "name": "Ines Renner",
+      "title": "Owner"
+    },
+    "escalation_notes": [],
+    "nps_score": 49,
+    "last_login_days_ago": 4,
+    "integrations_active": [
+      "Loyalty",
+      "Marketplace",
+      "Payroll",
+      "Webhooks"
+    ],
+    "region": "EU-West",
+    "industry": "Fashion"
+  },
+  {
+    "account_id": "ACC-2007",
+    "company": "Goldcrest Bakeries",
+    "tam": "Owen Castell",
+    "plan_tier": "Business",
+    "arr_usd": 67200,
+    "seats_licensed": 138,
+    "seats_active": 123,
+    "products": [
+      "Stockroom",
+      "TillPoint",
+      "SalesLens"
+    ],
+    "health_status": "Healthy",
+    "usage_trend": "Increasing",
+    "open_tickets": 0,
+    "p1_tickets_last_30d": 0,
+    "customer_since": "2022-01-28",
+    "renewal_date": "2027-01-27",
+    "last_qbr_date": "2026-12-06",
+    "primary_contact": {
+      "name": "Rosa Pryce",
+      "title": "IT Manager"
+    },
+    "escalation_notes": [],
+    "nps_score": 46,
+    "last_login_days_ago": 5,
+    "integrations_active": [
+      "Loyalty",
+      "Marketplace",
+      "Payroll",
+      "Webhooks"
+    ],
+    "region": "UK",
+    "industry": "Food"
+  },
+  {
+    "account_id": "ACC-2008",
+    "company": "Harrowgate Toys",
+    "tam": "Priyanka Rao",
+    "plan_tier": "Professional",
+    "arr_usd": 18300,
+    "seats_licensed": 47,
+    "seats_active": 31,
+    "products": [
+      "Stockroom",
+      "ShipDesk",
+      "ShopPages",
+      "TillPoint"
+    ],
+    "health_status": "At Risk",
+    "usage_trend": "Declining",
+    "open_tickets": 1,
+    "p1_tickets_last_30d": 0,
+    "customer_since": "2025-09-30",
+    "renewal_date": "2027-09-30",
+    "last_qbr_date": "2026-09-01",
+    "primary_contact": {
+      "name": "Odette Whitlock",
+      "title": "Finance Director"
+    },
+    "escalation_notes": [
+      "Main contact left the company in November"
+    ],
+    "nps_score": -8,
+    "last_login_days_ago": 2,
+    "integrations_active": [
+      "Accounting",
+      "Loyalty",
+      "Marketplace",
+      "Webhooks"
+    ],
+    "region": "US-East",
+    "industry": "Toys"
+  },
+  {
+    "account_id": "ACC-2009",
+    "company": "Inkberry Stationers",
+    "tam": "Priyanka Rao",
+    "plan_tier": "Starter",
+    "arr_usd": 2100,
+    "seats_licensed": 8,
+    "seats_active": 7,
+    "products": [
+      "ShopPages",
+      "TillPoint"
+    ],
+    "health_status": "Healthy",
+    "usage_trend": "Increasing",
+    "open_tickets": 0,
+    "p1_tickets_last_30d": 0,
+    "customer_since": "2023-07-09",
+    "renewal_date": "2027-07-08",
+    "last_qbr_date": "2026-11-07",
+    "primary_contact": {
+      "name": "Edda Oakes",
+      "title": "Operations Manager"
+    },
+    "escalation_notes": [],
+    "nps_score": null,
+    "last_login_days_ago": 3,
+    "integrations_active": [],
+    "region": "EU-West",
+    "industry": "Stationery"
+  },
+  {
+    "account_id": "ACC-2010",
+    "company": "Juniper Lane Homeware",
+    "tam": "Nadia Thorne",
+    "plan_tier": "Business",
+    "arr_usd": 104900,
+    "seats_licensed": 218,
+    "seats_active": 178,
+    "products": [
+      "Stockroom",
+      "ShipDesk",
+      "ShopPages",
+      "SalesLens"
+    ],
+    "health_status": "Healthy",
+    "usage_trend": "Stable",
+    "open_tickets": 0,
+    "p1_tickets_last_30d": 0,
+    "customer_since": "2025-02-02",
+    "renewal_date": "2027-02-02",
+    "last_qbr_date": "2026-10-16",
+    "primary_contact": {
+      "name": "Una Brandt",
+      "title": "Warehouse Manager"
+    },
+    "escalation_notes": [],
+    "nps_score": 47,
+    "last_login_days_ago": 5,
+    "integrations_active": [
+      "Accounting",
+      "Email marketing",
+      "Marketplace"
+    ],
+    "region": "US-West",
+    "industry": "Home and Garden"
+  },
+  {
+    "account_id": "ACC-2011",
+    "company": "Kestrel Audio",
+    "tam": "Owen Castell",
+    "plan_tier": "Professional",
+    "arr_usd": 22400,
+    "seats_licensed": 54,
+    "seats_active": 14,
+    "products": [
+      "Stockroom",
+      "ShipDesk",
+      "ShopPages"
+    ],
+    "health_status": "Churning",
+    "usage_trend": "Declining",
+    "open_tickets": 0,
+    "p1_tickets_last_30d": 0,
+    "customer_since": "2025-04-18",
+    "renewal_date": "2027-04-18",
+    "last_qbr_date": "2026-05-07",
+    "primary_contact": {
+      "name": "Una Whitlock",
+      "title": "E-commerce Lead"
+    },
+    "escalation_notes": [
+      "Gave notice that the contract will not be renewed",
+      "Asked how to export all data"
+    ],
+    "nps_score": -54,
+    "last_login_days_ago": 33,
+    "integrations_active": [
+      "Loyalty",
+      "Marketplace"
+    ],
+    "region": "US-East",
+    "industry": "Electronics"
+  },
+  {
+    "account_id": "ACC-2012",
+    "company": "Larkspur Florists",
+    "tam": "Mateo Silva",
+    "plan_tier": "Starter",
+    "arr_usd": 1600,
+    "seats_licensed": 5,
+    "seats_active": 4,
+    "products": [
+      "ShopPages",
+      "TillPoint"
+    ],
+    "health_status": "Healthy",
+    "usage_trend": "Stable",
+    "open_tickets": 1,
+    "p1_tickets_last_30d": 0,
+    "customer_since": "2024-11-14",
+    "renewal_date": "2027-11-14",
+    "last_qbr_date": "2026-11-12",
+    "primary_contact": {
+      "name": "Mina Abbott",
+      "title": "Operations Manager"
+    },
+    "escalation_notes": [],
+    "nps_score": 34,
+    "last_login_days_ago": 0,
+    "integrations_active": [],
+    "region": "UK",
+    "industry": "Flowers"
+  },
+  {
+    "account_id": "ACC-2013",
+    "company": "Mossbank Farm Shops",
+    "tam": "Nadia Thorne",
+    "plan_tier": "Professional",
+    "arr_usd": 12200,
+    "seats_licensed": 34,
+    "seats_active": 30,
+    "products": [
+      "Stockroom",
+      "TillPoint",
+      "SalesLens"
+    ],
+    "health_status": "Healthy",
+    "usage_trend": "Increasing",
+    "open_tickets": 2,
+    "p1_tickets_last_30d": 0,
+    "customer_since": "2025-08-25",
+    "renewal_date": "2027-08-25",
+    "last_qbr_date": "2026-11-16",
+    "primary_contact": {
+      "name": "Jonas Oakes",
+      "title": "IT Manager"
+    },
+    "escalation_notes": [],
+    "nps_score": 61,
+    "last_login_days_ago": 3,
+    "integrations_active": [
+      "Loyalty",
+      "Marketplace"
+    ],
+    "region": "UK",
+    "industry": "Food"
+  },
+  {
+    "account_id": "ACC-2014",
+    "company": "Northwillow Furniture",
+    "tam": "Freya Lindqvist",
+    "plan_tier": "Enterprise",
+    "arr_usd": 419700,
+    "seats_licensed": 832,
+    "seats_active": 744,
+    "products": [
+      "Stockroom",
+      "ShipDesk",
+      "ShopPages",
+      "TillPoint",
+      "SalesLens"
+    ],
+    "health_status": "Healthy",
+    "usage_trend": "Increasing",
+    "open_tickets": 1,
+    "p1_tickets_last_30d": 0,
+    "customer_since": "2023-03-09",
+    "renewal_date": "2027-03-08",
+    "last_qbr_date": "2026-11-11",
+    "primary_contact": {
+      "name": "Yusuf Castellan",
+      "title": "E-commerce Lead"
+    },
+    "escalation_notes": [],
+    "nps_score": 42,
+    "last_login_days_ago": 5,
+    "integrations_active": [
+      "Accounting",
+      "Loyalty"
+    ],
+    "region": "EU-North",
+    "industry": "Home and Garden"
+  },
+  {
+    "account_id": "ACC-2015",
+    "company": "Oakhurst Pet Supplies",
+    "tam": "Mateo Silva",
+    "plan_tier": "Business",
+    "arr_usd": 40500,
+    "seats_licensed": 82,
+    "seats_active": 53,
+    "products": [
+      "Stockroom",
+      "ShipDesk",
+      "ShopPages",
+      "SalesLens"
+    ],
+    "health_status": "At Risk",
+    "usage_trend": "Declining",
+    "open_tickets": 3,
+    "p1_tickets_last_30d": 1,
+    "customer_since": "2024-07-23",
+    "renewal_date": "2027-07-23",
+    "last_qbr_date": "2026-07-23",
+    "primary_contact": {
+      "name": "Viktor Quill",
+      "title": "Head of Retail"
+    },
+    "escalation_notes": [
+      "Asked to be released from the annual contract early"
+    ],
+    "nps_score": -7,
+    "last_login_days_ago": 1,
+    "integrations_active": [
+      "Marketplace",
+      "Payroll"
+    ],
+    "region": "US-West",
+    "industry": "Pets"
+  },
+  {
+    "account_id": "ACC-2016",
+    "company": "Pebblecove Surf",
+    "tam": "Freya Lindqvist",
+    "plan_tier": "Professional",
+    "arr_usd": 14400,
+    "seats_licensed": 36,
+    "seats_active": 29,
+    "products": [
+      "Stockroom",
+      "ShipDesk",
+      "ShopPages",
+      "TillPoint"
+    ],
+    "health_status": "Healthy",
+    "usage_trend": "Increasing",
+    "open_tickets": 1,
+    "p1_tickets_last_30d": 0,
+    "customer_since": "2023-07-22",
+    "renewal_date": "2027-07-21",
+    "last_qbr_date": "2026-11-11",
+    "primary_contact": {
+      "name": "Farid Lund",
+      "title": "Head of Retail"
+    },
+    "escalation_notes": [],
+    "nps_score": 61,
+    "last_login_days_ago": 6,
+    "integrations_active": [
+      "Email marketing",
+      "Loyalty",
+      "Marketplace",
+      "Webhooks"
+    ],
+    "region": "APAC",
+    "industry": "Sports"
+  },
+  {
+    "account_id": "ACC-2017",
+    "company": "Quillfeather Gifts",
+    "tam": "Nadia Thorne",
+    "plan_tier": "Starter",
+    "arr_usd": 2100,
+    "seats_licensed": 7,
+    "seats_active": 2,
+    "products": [
+      "ShopPages",
+      "TillPoint"
+    ],
+    "health_status": "Churning",
+    "usage_trend": "Inactive",
+    "open_tickets": 2,
+    "p1_tickets_last_30d": 0,
+    "customer_since": "2024-09-23",
+    "renewal_date": "2027-09-23",
+    "last_qbr_date": "2026-05-19",
+    "primary_contact": {
+      "name": "Dario Gifford",
+      "title": "Head of Retail"
+    },
+    "escalation_notes": [
+      "Told support they are closing their shop in spring"
+    ],
+    "nps_score": null,
+    "last_login_days_ago": 14,
+    "integrations_active": [],
+    "region": "UK",
+    "industry": "Gifts"
+  },
+  {
+    "account_id": "ACC-2018",
+    "company": "Rookery Lane Clothing",
+    "tam": "Mateo Silva",
+    "plan_tier": "Business",
+    "arr_usd": 88100,
+    "seats_licensed": 186,
+    "seats_active": 175,
+    "products": [
+      "Stockroom",
+      "ShipDesk",
+      "ShopPages",
+      "TillPoint",
+      "SalesLens"
+    ],
+    "health_status": "Healthy",
+    "usage_trend": "Increasing",
+    "open_tickets": 1,
+    "p1_tickets_last_30d": 0,
+    "customer_since": "2025-08-24",
+    "renewal_date": "2027-08-24",
+    "last_qbr_date": "2026-11-17",
+    "primary_contact": {
+      "name": "Farid Abbott",
+      "title": "IT Manager"
+    },
+    "escalation_notes": [],
+    "nps_score": 52,
+    "last_login_days_ago": 4,
+    "integrations_active": [
+      "Accounting",
+      "Loyalty"
+    ],
+    "region": "UK",
+    "industry": "Fashion"
+  },
+  {
+    "account_id": "ACC-2019",
+    "company": "Saltmarsh Fishmongers",
+    "tam": "Freya Lindqvist",
+    "plan_tier": "Starter",
+    "arr_usd": 2500,
+    "seats_licensed": 8,
+    "seats_active": 7,
+    "products": [
+      "Stockroom",
+      "TillPoint"
+    ],
+    "health_status": "Healthy",
+    "usage_trend": "Increasing",
+    "open_tickets": 0,
+    "p1_tickets_last_30d": 0,
+    "customer_since": "2023-08-07",
+    "renewal_date": "2027-08-06",
+    "last_qbr_date": "2026-11-03",
+    "primary_contact": {
+      "name": "Ines Vance",
+      "title": "E-commerce Lead"
+    },
+    "escalation_notes": [],
+    "nps_score": null,
+    "last_login_days_ago": 6,
+    "integrations_active": [],
+    "region": "UK",
+    "industry": "Food"
+  },
+  {
+    "account_id": "ACC-2020",
+    "company": "Thistledown Baby",
+    "tam": "Owen Castell",
+    "plan_tier": "Business",
+    "arr_usd": 57600,
+    "seats_licensed": 137,
+    "seats_active": 108,
+    "products": [
+      "Stockroom",
+      "ShipDesk",
+      "ShopPages",
+      "SalesLens"
+    ],
+    "health_status": "Healthy",
+    "usage_trend": "Increasing",
+    "open_tickets": 0,
+    "p1_tickets_last_30d": 0,
+    "customer_since": "2022-07-26",
+    "renewal_date": "2027-07-25",
+    "last_qbr_date": "2026-11-11",
+    "primary_contact": {
+      "name": "Zara Faber",
+      "title": "Finance Director"
+    },
+    "escalation_notes": [],
+    "nps_score": 62,
+    "last_login_days_ago": 2,
+    "integrations_active": [
+      "Accounting",
+      "Email marketing",
+      "Loyalty"
+    ],
+    "region": "EU-West",
+    "industry": "Baby"
+  },
+  {
+    "account_id": "ACC-2021",
+    "company": "Umberfield Hardware",
+    "tam": "Priyanka Rao",
+    "plan_tier": "Enterprise",
+    "arr_usd": 290800,
+    "seats_licensed": 622,
+    "seats_active": 339,
+    "products": [
+      "Stockroom",
+      "ShipDesk",
+      "ShopPages",
+      "TillPoint",
+      "SalesLens"
+    ],
+    "health_status": "At Risk",
+    "usage_trend": "Declining",
+    "open_tickets": 5,
+    "p1_tickets_last_30d": 0,
+    "customer_since": "2022-12-06",
+    "renewal_date": "2027-12-05",
+    "last_qbr_date": "2026-07-05",
+    "primary_contact": {
+      "name": "Nils Abbott",
+      "title": "Operations Manager"
+    },
+    "escalation_notes": [
+      "Usage review was cancelled twice by the customer",
+      "Purchasing team asked for a competing quote"
+    ],
+    "nps_score": null,
+    "last_login_days_ago": 0,
+    "integrations_active": [
+      "Accounting",
+      "Email marketing",
+      "Payroll"
+    ],
+    "region": "US-East",
+    "industry": "Home and Garden"
+  },
+  {
+    "account_id": "ACC-2022",
+    "company": "Velmora Cosmetics",
+    "tam": "Freya Lindqvist",
+    "plan_tier": "Enterprise",
+    "arr_usd": 288700,
+    "seats_licensed": 622,
+    "seats_active": 533,
+    "products": [
+      "Stockroom",
+      "ShipDesk",
+      "ShopPages",
+      "TillPoint",
+      "SalesLens"
+    ],
+    "health_status": "Healthy",
+    "usage_trend": "Increasing",
+    "open_tickets": 1,
+    "p1_tickets_last_30d": 0,
+    "customer_since": "2024-07-31",
+    "renewal_date": "2027-07-31",
+    "last_qbr_date": "2026-10-31",
+    "primary_contact": {
+      "name": "Greta Tamm",
+      "title": "Owner"
+    },
+    "escalation_notes": [],
+    "nps_score": 73,
+    "last_login_days_ago": 0,
+    "integrations_active": [
+      "Email marketing",
+      "Loyalty",
+      "Webhooks"
+    ],
+    "region": "EU-West",
+    "industry": "Beauty"
+  },
+  {
+    "account_id": "ACC-2023",
+    "company": "Wrenfield Grocers",
+    "tam": "Mateo Silva",
+    "plan_tier": "Business",
+    "arr_usd": 73900,
+    "seats_licensed": 144,
+    "seats_active": 120,
+    "products": [
+      "Stockroom",
+      "ShipDesk",
+      "TillPoint",
+      "SalesLens"
+    ],
+    "health_status": "Healthy",
+    "usage_trend": "Increasing",
+    "open_tickets": 1,
+    "p1_tickets_last_30d": 0,
+    "customer_since": "2024-01-09",
+    "renewal_date": "2027-01-08",
+    "last_qbr_date": "2026-12-05",
+    "primary_contact": {
+      "name": "Jonas Yates",
+      "title": "Warehouse Manager"
+    },
+    "escalation_notes": [],
+    "nps_score": 37,
+    "last_login_days_ago": 2,
+    "integrations_active": [
+      "Accounting",
+      "Email marketing",
+      "Loyalty",
+      "Payroll"
+    ],
+    "region": "UK",
+    "industry": "Food"
+  },
+  {
+    "account_id": "ACC-2024",
+    "company": "Yarrow & Pike Tools",
+    "tam": "Nadia Thorne",
+    "plan_tier": "Professional",
+    "arr_usd": 14300,
+    "seats_licensed": 33,
+    "seats_active": 26,
+    "products": [
+      "Stockroom",
+      "ShipDesk",
+      "ShopPages"
+    ],
+    "health_status": "Healthy",
+    "usage_trend": "Increasing",
+    "open_tickets": 0,
+    "p1_tickets_last_30d": 0,
+    "customer_since": "2023-02-18",
+    "renewal_date": "2027-02-17",
+    "last_qbr_date": "2026-11-03",
+    "primary_contact": {
+      "name": "Dario Dray",
+      "title": "Operations Manager"
+    },
+    "escalation_notes": [],
+    "nps_score": null,
+    "last_login_days_ago": 2,
+    "integrations_active": [
+      "Accounting",
+      "Marketplace",
+      "Webhooks"
+    ],
+    "region": "US-East",
+    "industry": "Home and Garden"
+  },
+  {
+    "account_id": "ACC-2025",
+    "company": "Zephyrine Lighting",
+    "tam": "Mateo Silva",
+    "plan_tier": "Professional",
+    "arr_usd": 13000,
+    "seats_licensed": 34,
+    "seats_active": 29,
+    "products": [
+      "Stockroom",
+      "ShipDesk",
+      "ShopPages",
+      "SalesLens"
+    ],
+    "health_status": "Healthy",
+    "usage_trend": "Stable",
+    "open_tickets": 0,
+    "p1_tickets_last_30d": 0,
+    "customer_since": "2024-05-09",
+    "renewal_date": "2027-05-09",
+    "last_qbr_date": "2026-11-14",
+    "primary_contact": {
+      "name": "Edda Faber",
+      "title": "E-commerce Lead"
+    },
+    "escalation_notes": [],
+    "nps_score": null,
+    "last_login_days_ago": 5,
+    "integrations_active": [
+      "Accounting",
+      "Email marketing",
+      "Loyalty",
+      "Marketplace"
+    ],
+    "region": "EU-North",
+    "industry": "Electronics"
+  },
+  {
+    "account_id": "ACC-2026",
+    "company": "Ashgrove Wine Merchants",
+    "tam": "Mateo Silva",
+    "plan_tier": "Business",
+    "arr_usd": 33900,
+    "seats_licensed": 74,
+    "seats_active": 71,
+    "products": [
+      "Stockroom",
+      "ShipDesk",
+      "ShopPages",
+      "TillPoint"
+    ],
+    "health_status": "Healthy",
+    "usage_trend": "Stable",
+    "open_tickets": 0,
+    "p1_tickets_last_30d": 0,
+    "customer_since": "2023-07-30",
+    "renewal_date": "2027-07-29",
+    "last_qbr_date": "2026-11-04",
+    "primary_contact": {
+      "name": "Viktor Sorrell",
+      "title": "Operations Manager"
+    },
+    "escalation_notes": [],
+    "nps_score": 65,
+    "last_login_days_ago": 0,
+    "integrations_active": [
+      "Email marketing",
+      "Loyalty",
+      "Payroll"
+    ],
+    "region": "EU-West",
+    "industry": "Drinks"
+  },
+  {
+    "account_id": "ACC-2027",
+    "company": "Birchline Optics",
+    "tam": "Nadia Thorne",
+    "plan_tier": "Professional",
+    "arr_usd": 6300,
+    "seats_licensed": 15,
+    "seats_active": 12,
+    "products": [
+      "Stockroom",
+      "TillPoint",
+      "SalesLens"
+    ],
+    "health_status": "Healthy",
+    "usage_trend": "Stable",
+    "open_tickets": 0,
+    "p1_tickets_last_30d": 0,
+    "customer_since": "2025-09-18",
+    "renewal_date": "2027-09-18",
+    "last_qbr_date": "2026-10-16",
+    "primary_contact": {
+      "name": "Hugo Vance",
+      "title": "E-commerce Lead"
+    },
+    "escalation_notes": [],
+    "nps_score": 77,
+    "last_login_days_ago": 6,
+    "integrations_active": [
+      "Email marketing",
+      "Loyalty",
+      "Marketplace",
+      "Payroll"
+    ],
+    "region": "EU-North",
+    "industry": "Health"
+  },
+  {
+    "account_id": "ACC-2028",
+    "company": "Copperleaf Jewellers",
+    "tam": "Priyanka Rao",
+    "plan_tier": "Business",
+    "arr_usd": 63200,
+    "seats_licensed": 140,
+    "seats_active": 42,
+    "products": [
+      "Stockroom",
+      "ShopPages",
+      "TillPoint",
+      "SalesLens"
+    ],
+    "health_status": "Churning",
+    "usage_trend": "Inactive",
+    "open_tickets": 0,
+    "p1_tickets_last_30d": 0,
+    "customer_since": "2023-12-14",
+    "renewal_date": "2027-12-13",
+    "last_qbr_date": "2026-07-20",
+    "primary_contact": {
+      "name": "Wanda Sorrell",
+      "title": "IT Manager"
+    },
+    "escalation_notes": [
+      "New owner uses a different system in all other shops"
+    ],
+    "nps_score": -40,
+    "last_login_days_ago": 25,
+    "integrations_active": [
+      "Accounting",
+      "Webhooks"
+    ],
+    "region": "APAC",
+    "industry": "Jewellery"
+  },
+  {
+    "account_id": "ACC-2029",
+    "company": "Driftwater Camping",
+    "tam": "Mateo Silva",
+    "plan_tier": "Business",
+    "arr_usd": 80600,
+    "seats_licensed": 160,
+    "seats_active": 144,
+    "products": [
+      "Stockroom",
+      "ShipDesk",
+      "ShopPages",
+      "TillPoint",
+      "SalesLens"
+    ],
+    "health_status": "Healthy",
+    "usage_trend": "Stable",
+    "open_tickets": 3,
+    "p1_tickets_last_30d": 0,
+    "customer_since": "2024-12-16",
+    "renewal_date": "2027-12-16",
+    "last_qbr_date": "2026-10-25",
+    "primary_contact": {
+      "name": "Jonas Lund",
+      "title": "E-commerce Lead"
+    },
+    "escalation_notes": [],
+    "nps_score": 38,
+    "last_login_days_ago": 5,
+    "integrations_active": [
+      "Accounting"
+    ],
+    "region": "APAC",
+    "industry": "Sports"
+  },
+  {
+    "account_id": "ACC-2030",
+    "company": "Everglen Nurseries",
+    "tam": "Freya Lindqvist",
+    "plan_tier": "Professional",
+    "arr_usd": 17900,
+    "seats_licensed": 46,
+    "seats_active": 36,
+    "products": [
+      "Stockroom",
+      "ShipDesk",
+      "TillPoint"
+    ],
+    "health_status": "Healthy",
+    "usage_trend": "Increasing",
+    "open_tickets": 0,
+    "p1_tickets_last_30d": 0,
+    "customer_since": "2023-03-30",
+    "renewal_date": "2027-03-29",
+    "last_qbr_date": "2026-10-15",
+    "primary_contact": {
+      "name": "Mina Renner",
+      "title": "E-commerce Lead"
+    },
+    "escalation_notes": [],
+    "nps_score": 72,
+    "last_login_days_ago": 1,
+    "integrations_active": [
+      "Accounting"
+    ],
+    "region": "US-West",
+    "industry": "Home and Garden"
+  },
+  {
+    "account_id": "ACC-2031",
+    "company": "Foxglove Fabrics",
+    "tam": "Priyanka Rao",
+    "plan_tier": "Starter",
+    "arr_usd": 1200,
+    "seats_licensed": 4,
+    "seats_active": 3,
+    "products": [
+      "Stockroom",
+      "ShopPages"
+    ],
+    "health_status": "Healthy",
+    "usage_trend": "Increasing",
+    "open_tickets": 1,
+    "p1_tickets_last_30d": 0,
+    "customer_since": "2026-02-18",
+    "renewal_date": "2027-02-18",
+    "last_qbr_date": "2026-11-14",
+    "primary_contact": {
+      "name": "Tomas Vance",
+      "title": "Warehouse Manager"
+    },
+    "escalation_notes": [],
+    "nps_score": 48,
+    "last_login_days_ago": 2,
+    "integrations_active": [],
+    "region": "US-West",
+    "industry": "Crafts"
+  },
+  {
+    "account_id": "ACC-2032",
+    "company": "Greywether Coffee",
+    "tam": "Owen Castell",
+    "plan_tier": "Business",
+    "arr_usd": 109100,
+    "seats_licensed": 208,
+    "seats_active": 170,
+    "products": [
+      "Stockroom",
+      "ShipDesk",
+      "ShopPages",
+      "TillPoint",
+      "SalesLens"
+    ],
+    "health_status": "Healthy",
+    "usage_trend": "Increasing",
+    "open_tickets": 2,
+    "p1_tickets_last_30d": 0,
+    "customer_since": "2023-08-17",
+    "renewal_date": "2027-08-16",
+    "last_qbr_date": "2026-11-16",
+    "primary_contact": {
+      "name": "Viktor Abbott",
+      "title": "Warehouse Manager"
+    },
+    "escalation_notes": [],
+    "nps_score": 60,
+    "last_login_days_ago": 3,
+    "integrations_active": [
+      "Accounting",
+      "Loyalty",
+      "Marketplace"
+    ],
+    "region": "US-West",
+    "industry": "Food"
+  },
+  {
+    "account_id": "ACC-2033",
+    "company": "Hazelmoor Antiques",
+    "tam": "Owen Castell",
+    "plan_tier": "Starter",
+    "arr_usd": 1100,
+    "seats_licensed": 4,
+    "seats_active": 3,
+    "products": [
+      "Stockroom",
+      "ShopPages",
+      "TillPoint"
+    ],
+    "health_status": "New",
+    "usage_trend": "Increasing",
+    "open_tickets": 2,
+    "p1_tickets_last_30d": 0,
+    "customer_since": "2026-10-10",
+    "renewal_date": "2027-10-10",
+    "last_qbr_date": "2026-11-09",
+    "primary_contact": {
+      "name": "Lorcan Castellan",
+      "title": "IT Manager"
+    },
+    "escalation_notes": [],
+    "nps_score": 44,
+    "last_login_days_ago": 1,
+    "integrations_active": [],
+    "region": "UK",
+    "industry": "Gifts"
+  },
+  {
+    "account_id": "ACC-2034",
+    "company": "Ironbark Workwear",
+    "tam": "Owen Castell",
+    "plan_tier": "Business",
+    "arr_usd": 93800,
+    "seats_licensed": 223,
+    "seats_active": 104,
+    "products": [
+      "Stockroom",
+      "ShipDesk",
+      "ShopPages",
+      "TillPoint",
+      "SalesLens"
+    ],
+    "health_status": "New",
+    "usage_trend": "Increasing",
+    "open_tickets": 1,
+    "p1_tickets_last_30d": 0,
+    "customer_since": "2026-10-29",
+    "renewal_date": "2027-10-29",
+    "last_qbr_date": "2026-11-28",
+    "primary_contact": {
+      "name": "Zara Castellan",
+      "title": "Owner"
+    },
+    "escalation_notes": [],
+    "nps_score": 29,
+    "last_login_days_ago": 5,
+    "integrations_active": [
+      "Email marketing"
+    ],
+    "region": "APAC",
+    "industry": "Fashion"
+  },
+  {
+    "account_id": "ACC-2035",
+    "company": "Jasperton Music",
+    "tam": "Freya Lindqvist",
+    "plan_tier": "Professional",
+    "arr_usd": 17300,
+    "seats_licensed": 42,
+    "seats_active": 27,
+    "products": [
+      "Stockroom",
+      "ShipDesk",
+      "ShopPages",
+      "TillPoint"
+    ],
+    "health_status": "New",
+    "usage_trend": "Increasing",
+    "open_tickets": 1,
+    "p1_tickets_last_30d": 0,
+    "customer_since": "2026-10-21",
+    "renewal_date": "2027-10-21",
+    "last_qbr_date": "2026-11-20",
+    "primary_contact": {
+      "name": "Tomas Lund",
+      "title": "Operations Manager"
+    },
+    "escalation_notes": [],
+    "nps_score": null,
+    "last_login_days_ago": 0,
+    "integrations_active": [
+      "Accounting",
+      "Email marketing",
+      "Marketplace",
+      "Payroll"
+    ],
+    "region": "US-East",
+    "industry": "Music"
+  },
+  {
+    "account_id": "ACC-2036",
+    "company": "Kingsferry Kitchens",
+    "tam": "Freya Lindqvist",
+    "plan_tier": "Enterprise",
+    "arr_usd": 318400,
+    "seats_licensed": 632,
+    "seats_active": 422,
+    "products": [
+      "Stockroom",
+      "ShipDesk",
+      "ShopPages",
+      "TillPoint",
+      "SalesLens"
+    ],
+    "health_status": "New",
+    "usage_trend": "Increasing",
+    "open_tickets": 2,
+    "p1_tickets_last_30d": 0,
+    "customer_since": "2026-10-17",
+    "renewal_date": "2027-10-17",
+    "last_qbr_date": "2026-11-16",
+    "primary_contact": {
+      "name": "Mina Keating",
+      "title": "Head of Retail"
+    },
+    "escalation_notes": [],
+    "nps_score": 39,
+    "last_login_days_ago": 1,
+    "integrations_active": [
+      "Email marketing",
+      "Loyalty",
+      "Webhooks"
+    ],
+    "region": "EU-West",
+    "industry": "Home and Garden"
+  },
+  {
+    "account_id": "ACC-2037",
+    "company": "Lindenbrook Teas",
+    "tam": "Freya Lindqvist",
+    "plan_tier": "Professional",
+    "arr_usd": 10600,
+    "seats_licensed": 25,
+    "seats_active": 10,
+    "products": [
+      "Stockroom",
+      "ShipDesk",
+      "ShopPages",
+      "TillPoint"
+    ],
+    "health_status": "New",
+    "usage_trend": "Increasing",
+    "open_tickets": 1,
+    "p1_tickets_last_30d": 0,
+    "customer_since": "2026-09-29",
+    "renewal_date": "2027-09-29",
+    "last_qbr_date": "2026-10-29",
+    "primary_contact": {
+      "name": "Kaya Dray",
+      "title": "IT Manager"
+    },
+    "escalation_notes": [],
+    "nps_score": 38,
+    "last_login_days_ago": 2,
+    "integrations_active": [
+      "Email marketing",
+      "Loyalty"
+    ],
+    "region": "EU-West",
+    "industry": "Drinks"
+  },
+  {
+    "account_id": "ACC-2038",
+    "company": "Millrace Sporting Goods",
+    "tam": "Freya Lindqvist",
+    "plan_tier": "Business",
+    "arr_usd": 64600,
+    "seats_licensed": 129,
+    "seats_active": 66,
+    "products": [
+      "Stockroom",
+      "ShipDesk",
+      "ShopPages",
+      "TillPoint",
+      "SalesLens"
+    ],
+    "health_status": "At Risk",
+    "usage_trend": "Stable",
+    "open_tickets": 0,
+    "p1_tickets_last_30d": 2,
+    "customer_since": "2023-11-20",
+    "renewal_date": "2027-11-19",
+    "last_qbr_date": "2026-08-04",
+    "primary_contact": {
+      "name": "Odette Usher",
+      "title": "Owner"
+    },
+    "escalation_notes": [
+      "Two P1 incidents in December were reported by phone and not logged as tickets"
+    ],
+    "nps_score": -5,
+    "last_login_days_ago": 5,
+    "integrations_active": [
+      "Email marketing",
+      "Payroll",
+      "Webhooks"
+    ],
+    "region": "US-East",
+    "industry": "Sports"
+  },
+  {
+    "account_id": "ACC-2039",
+    "company": "Nettlecombe Crafts",
+    "tam": "Mateo Silva",
+    "plan_tier": "Professional",
+    "arr_usd": 8100,
+    "seats_licensed": 18,
+    "seats_active": 17,
+    "products": [
+      "Stockroom",
+      "ShipDesk",
+      "ShopPages"
+    ],
+    "health_status": "Healthy",
+    "usage_trend": "Increasing",
+    "open_tickets": 0,
+    "p1_tickets_last_30d": 0,
+    "customer_since": "2025-10-31",
+    "renewal_date": "2027-10-31",
+    "last_qbr_date": "2026-10-20",
+    "primary_contact": {
+      "name": "Stellan Quill",
+      "title": "Head of Retail"
+    },
+    "escalation_notes": [],
+    "nps_score": 71,
+    "last_login_days_ago": 2,
+    "integrations_active": [
+      "Webhooks"
+    ],
+    "region": "UK",
+    "industry": "Crafts"
+  },
+  {
+    "account_id": "ACC-2040",
+    "company": "Orchard Row Deli",
+    "tam": "Priyanka Rao",
+    "plan_tier": "Professional",
+    "arr_usd": 24100,
+    "seats_licensed": 58,
+    "seats_active": 48,
+    "products": [
+      "Stockroom",
+      "ShipDesk",
+      "TillPoint",
+      "SalesLens"
+    ],
+    "health_status": "Healthy",
+    "usage_trend": "Increasing",
+    "open_tickets": 3,
+    "p1_tickets_last_30d": 0,
+    "customer_since": "2022-12-30",
+    "renewal_date": "2026-12-29",
+    "last_qbr_date": "2026-12-08",
+    "primary_contact": {
+      "name": "Tomas Usher",
+      "title": "E-commerce Lead"
+    },
+    "escalation_notes": [],
+    "nps_score": 79,
+    "last_login_days_ago": 6,
+    "integrations_active": [
+      "Accounting",
+      "Email marketing",
+      "Payroll",
+      "Webhooks"
+    ],
+    "region": "US-West",
+    "industry": "Food"
+  }
+]
